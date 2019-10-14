@@ -40,6 +40,8 @@
 | purposeCode |               |               |               |               |               |
 | chargeBearer |               |               |               |               |               |
 | serviceLevel |               |               |               |               |               |
+| remittanceInformationUnstructured |               |               |               |               |               |
+| remittanceInformation UnstructuredArray |               |               |               |               |              |
 |               |               |               |               |               |               |
 |               |               |               |               |               |               |
 |               |               |               |               |               |               |
@@ -51,4 +53,4 @@
 |               |               |               |               |               |               |
 |               |               |               |               |               |               |
 |               |               |               |               |               |               |
-
+|               |               |               |               |               |               |
