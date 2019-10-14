@@ -22,5 +22,7 @@
 
 ## Gagnaþáttur skilgreining
 
-..
+| Data Element  | Type          | SCT Core      | SCT INST Core | Target2 Paym Core | Cross Border CT Core |
+| ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|               |               |               |               |               |               |
 
