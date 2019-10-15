@@ -2,7 +2,11 @@
 
 ### Bakgrunnur
 
-..
+Markmið þessa skjals er að tryggja stöðlun á rafrænum bankasamskiptum hérlendis sem eru ennfremur í samræmi við alþjóðlega staðla. Notaður er Berlin-group tækniskilgreining fyrir Open banking og ISO 20022 skeyti á JSON formi.
+* Payment Initiation Service (PIS) til að vera starfrækt af greiðslumiðlunarþjónustuaðila (PISP) TPP eins og skilgreint er í 66. gr. [PSD2]
+* Account Information Service (AIS) til að vera starfrækt af reikningsþjónustuaðila (AISP) TPP eins og skilgreint er í 67. gr. [PSD2], og
+* Confirmation of the Availability of Funds service til að vera notað fyrir greiðslumiðlun (PIISP) TPP eins og skilgreint er í 65. gr. [PSD2].
+Til að reka nýju þjónustuna þarf TPP að fá aðgang að reikningi PSU sem venjulega er stjórnað af öðrum PSP sem heitir ASPSP (Account Service Service Payment Service Provider). 
 
 ### Skilgreining á innlendum greiðslum
 
