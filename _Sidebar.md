@@ -1,4 +1,4 @@
-[[Heim|Home]]<br>
-[[Innlendar greiðslur|Domestic-Payment-Definitions]]<br>
-[[Yfirlit bankareikninga|Account-Overview--Definitions]]<br>
-[[Viðauki|Appendix]]
+[[Heim|Home]]
+* [[Innlendar greiðslur|Domestic-Payment-Definitions]]
+* [[Yfirlit bankareikninga|Account-Overview--Definitions]]
+* [[Viðauki|Appendix]]
