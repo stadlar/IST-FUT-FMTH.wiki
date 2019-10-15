@@ -24,9 +24,9 @@
 
 | Data Element  | Type          | SCT Core      | SCT INST Core | Target2 Paym Core | Cross Border CT Core |
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-| endToEndIdentification |               |               |               |               |               |
-| debtorAccount (incl. type) |               |               |               |               |               |
-| debtorId |               |               |               |               |               |
+| endToEndIdentification     | Max35Text |               |               |               |               |
+| debtorAccount (incl. type) | Account Reference |               |               |               |               |
+| debtorId                   | Max70Text |               |               |               |               |
 | ultimateDebtor |               |               |               |               |               |
 | instructedAmount (inc. Curr.) |               |               |               |               |               |
 | currencyOfTransfer |               |               |               |               |               |
@@ -42,9 +42,9 @@
 | serviceLevel |               |               |               |               |               |
 | remittanceInformationUnstructured |               |               |               |               |               |
 | remittanceInformation UnstructuredArray |               |               |               |               |              |
-|               |               |               |               |               |               |
-|               |               |               |               |               |               |
-|               |               |               |               |               |               |
+| remittanceInformationStructured |               |               |               |               |               |
+| requestedExecutionDate |               |               |               |               |               |
+| requestedExecutionTime |               |               |               |               |               |
 |               |               |               |               |               |               |
 |               |               |               |               |               |               |
 |               |               |               |               |               |               |
