@@ -2,13 +2,19 @@
 
 ## Credit Transfer Initiation
 
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/CreditTransferUseCaseRealizationDiagram.png)
+
 ### Direct on behalf (1)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectOnBehalfScenario1/DirectOnBehalfScenario1CoreSequenceDiagram.png)
 
 ### Direct on behalf (2)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectOnBehalfscenario2/DirectOnBehalfScenario2CoreSequenceDiagram.png)
 
 ### Direct on behalf (3)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectOnBehalfScenario3/DirectOnBehalfScenario3CoreSequenceDiagram.png)
 
 ### Direct on behalf (4)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectOnBehalfScenario4/DirectOnBehalfScenario4CoreSequenceDiagram.png)
 
 ### Direct (1)
 
