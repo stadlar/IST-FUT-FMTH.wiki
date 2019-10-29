@@ -17,12 +17,16 @@
 ![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectOnBehalfScenario4/DirectOnBehalfScenario4CoreSequenceDiagram.png)
 
 ### Direct (1)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectScenario1/DirectScenario1CoreSequenceDiagram.png)
 
 ### Direct (2)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectScenario2/DirectScenario2CoreSequenceDiagram.png)
 
 ### Direct ePI (1)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectScenario2ePI1/DirectScenario2ePI1CoreSequenceDiagram.png)
 
 ### Direct ePI (2)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectScenario2ePI2/DirectScenario2ePI2CoreSequenceDiagram.png)
 
 ### Relay on behalf (1)
 
