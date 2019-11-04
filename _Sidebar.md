@@ -1,6 +1,6 @@
 * [[Home|Home]]
 * [[Innlendar greiðslur|Domestic-Payment-Definitions]]
-**  [[Methods]]
+* 1. [[Domestic Payment Definitions Methods|Domestic-Payment-Definitions-Methods]]
 ** [[Examples]]
 * [[Yfirlit bankareikninga|Account-Overview--Definitions]]
 * [[Atburðarrás|Scenarios]]
