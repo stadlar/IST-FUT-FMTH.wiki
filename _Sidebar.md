@@ -1,5 +1,7 @@
-* [[Heim|Home]]
+* [[Home|Home]]
 * [[Innlendar greiðslur|Domestic-Payment-Definitions]]
+** [[Methods]]
+** [[Examples]]
 * [[Yfirlit bankareikninga|Account-Overview--Definitions]]
 * [[Atburðarrás|Scenarios]]
 * [[Viðauki|Appendix]]
