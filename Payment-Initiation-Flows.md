@@ -6,8 +6,10 @@ differs on whether there are various authentication methods available for the PS
 following, the different API flows are provided as an overview of these different scenarios.
 
 ## Redirect SCA Approach: Explicit Start of the Authorisation Process
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/Flows/01-Redirect-SCA-Approach-Explicit-Start-of-the-Authorisation-Process.PNG)
 
 ## Redirect SCA Approach: Implicit Start of the Authorisation Process
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/Flows/02-Redirect-SCA-Approach-Implicit-Start-of-the-Authorisation-Process.PNG)
 
 ## OAuth2 SCA Approach: Implicit Start of the Authorisation Process
 
