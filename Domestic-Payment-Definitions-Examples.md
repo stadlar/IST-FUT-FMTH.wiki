@@ -1,5 +1,5 @@
 ## Account transfer
-`
+```xml
         <Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.03">
           <CstmrCdtTrfInitn>
             <GrpHdr>
@@ -33,4 +33,4 @@
             </PmtInf>
           </CstmrCdtTrfInitn>
         </Document>
-`
+```
