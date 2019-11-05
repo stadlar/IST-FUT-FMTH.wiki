@@ -1,5 +1,7 @@
 ## Account transfer
 
+Domestic payment from person to person
+
 ```javascript
 {
   "Document": {
@@ -7,15 +9,15 @@
     "CstmrCdtTrfInitn": {
       "GrpHdr": {
         "MsgId": "MIPI-123456789RI-123456789",
-        "CreDtTm": "2017-02-14T20:23:34.000Z",
+        "CreDtTm": "2019-11-05T13:23:34.000Z",
         "NbOfTxs": "1",
-        "CtrlSum": "123",
+        "CtrlSum": "999",
         "InitgPty": {
           "Nm": "PaymentInitiator",
           "Id": {
             "OrgId": {
               "Othr": {
-                "Id": "DE10000000012",
+                "Id": "IS10000000012",
                 "SchmeNm": { "Prptry": "PISP" }
               }
             }
@@ -26,27 +28,27 @@
         "PmtInfId": "BIPI-123456789RI-123456789",
         "PmtMtd": "TRF",
         "NbOfTxs": "1",
-        "CtrlSum": "123",
+        "CtrlSum": "999",
         "PmtTpInf": {
           "SvcLvl": { "Cd": "SEPA" }
         },
         "ReqdExctnDt": "2017-02-15",
         "Dbtr": { "Nm": "PSU Name" },
         "DbtrAcct": {
-          "Id": { "IBAN": "DE87200500001234567890" }
+          "Id": { "IBAN": "IS87200500001234567890" }
         },
         "ChrgBr": "SLEV",
         "CdtTrfTxInf": {
           "PmtId": { "EndToEndId": "RI-123456789" },
           "Amt": {
             "InstdAmt": {
-              "-Ccy": "EUR",
-              "#text": "123"
+              "-Ccy": "ISK",
+              "#text": "999"
             }
           },
           "Cdtr": { "Nm": "Merchant123" },
           "CdtrAcct": {
-            "Id": { "IBAN": " DE23100120020123456789" }
+            "Id": { "IBAN": " IS23100120020123456789" }
           },
           "RmtInf": { "Ustrd": "Ref Number Merchant-123456" }
         }
