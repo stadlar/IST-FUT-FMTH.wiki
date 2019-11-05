@@ -41,14 +41,20 @@ Url: /v1/{payment-service}/{payment-product}/{paymentId}/authorisations
 * Input: paymentId, authorisationId
 ```
 
+### Authorisation cancellation
 ```
-/v1/{payment-service}/{payment-product}/{paymentId}/cancellation-authorisations
-[POST] Start the authorization process for the cancellation of the addressed payment
-[GET] Will deliver an array of resource identifications to all generated cancellation authorization sub-resources.
+Url: /v1/{payment-service}/{payment-product}/{paymentId}/cancellation-authorisations
+[post] Start the authorization process for the cancellation of the addressed payment
+* Input: paymentId
+[get] Will deliver an array of resource identifications to all generated cancellation authorisation sub-resources.
+* Input: paymentId
 ```
 
+### Cancellation Payment Status
 ```
-/v1/{payment-service}/{payment-product}/{paymentId}/cancellation-authorisations/{cancellationId}
-[GET] Read the SCA status of the payment cancellation authorisation.
-[PUT] Update PSU Data for payment initiation cancellation
+Url: /v1/{payment-service}/{payment-product}/{paymentId}/cancellation-authorisations/{cancellationId}
+[get] Read the SCA status of the payment cancellation authorisation.
+* Input: paymentId, cancellationId
+[put] Update PSU Data for payment initiation cancellation
+* Input: paymentId, cancellationId
 ```
