@@ -1,5 +1,6 @@
 * [[Home|Home]]
 * [[Domestic Payment Definitions|Domestic-Payment-Definitions]]
+  * [[Payment Initiation Flows|Payment-Initiation-Flows]]
   * [[Methods|Domestic-Payment-Definitions-Methods]]
   * [[Examples|Domestic-Payment-Definitions-Examples]]
 * [[Yfirlit bankareikninga|Account-Overview--Definitions]]
