@@ -1,5 +1,13 @@
 ## Payment Methods
 
+### Payment Service
+```
+Possible values are:
+* payments
+* bulk-payments
+* periodic-payments
+```
+
 ### Payment Initiation
 ```
 Url: /v1/{payment-service}/{payment-product}
