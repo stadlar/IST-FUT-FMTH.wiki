@@ -7,8 +7,8 @@ Url: /v1/{payment-service}/{payment-product}
 * Input: paint.001
 ```
 
+### Payment Information
 ```
-Payment Information
 Url: /v1/{payment-service}/{payment-product}/{paymentId}
 [get] Get Payment Information
 * Input: paymentId
@@ -16,24 +16,29 @@ Url: /v1/{payment-service}/{payment-product}/{paymentId}
 * Input: paymentId
 ```
 
+### Status Report
 ```
-Status Report
 Url: /v1/{payment-service}/{payment-product}/{paymentId}/status
 [get] Check the transaction status of a payment initiation.
 * Input: paymentId
 ```
 
+### Payment Initiation Authorisation
 ```
-Payment Authorisation
-/v1/{payment-service}/{payment-product}/{paymentId}/authorisations
-[POST] Start the authorisation process for a payment initiation
-
+Url: /v1/{payment-service}/{payment-product}/{paymentId}/authorisations
+[post] Start the authorisation process for a payment initiation
+* Input: paymentId
+[get] Get Payment Initiation Authorisation Sub-Resources Request
+* Input: paymentId
 ```
 
+### Payment Authorisation
 ```
 /v1/{payment-service}/{payment-product}/{paymentId}/authorisations/{authorisationId}
 [GET] Read the SCA Status of the payment authorisation
+* Input: paymentId, authorisationId
 [PUT] Update PSU data for payment initiation
+* Input: paymentId, authorisationId
 ```
 
 ```
