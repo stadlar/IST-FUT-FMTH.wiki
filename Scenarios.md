@@ -29,16 +29,22 @@
 ![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/DirectScenario2ePI2/DirectScenario2ePI2CoreSequenceDiagram.png)
 
 ### Relay on behalf (1)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/RelayOnBehalfScenario1/RelayOnBehalfScenario1CoreSequenceDiagram.png)
 
 ### Relay on behalf (2)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/RelayOnbehalfScenario2/RelayOnBehalfScenario2CoreSequenceDiagram.png)
 
 ### Relay on behalf (3)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/RelayOnBehalfScenario3/RelayOnBehalfScenario3CoreSequenceDiagram.png)
 
 ### Relay on behalf (4)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/RelayOnBehalfScenario4/RelayOnBehalfScenario4CoreSequenceDiagram.png)
 
 ### Relay (1)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/RelayScenario1/RelayScenario1CoreSequenceDiagram.png)
 
 ### Relay (2)
+![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/CreditTransferInitiation/RelayScenario2/RelayScenario2CoreSequenceDiagram.png)
 
 > ## Direct Debit
 
