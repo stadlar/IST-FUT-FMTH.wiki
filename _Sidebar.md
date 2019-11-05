@@ -3,7 +3,7 @@
   * [[Requirements|Payment-Requirements]]
   * [[Initiation Flows|Payment-Initiation-Flows]]
   * [[Responses|Payment-Initiation-Responses]]
-  * [[Methods|Domestic-Payment-Definitions-Methods]]
+  * [[Methods|Payment-Definitions-Methods]]
   * [[Payment Product|Payment-Product]]
   * [[Examples|Domestic-Payment-Definitions-Examples]]
 * [[Yfirlit bankareikninga|Account-Overview--Definitions]]
