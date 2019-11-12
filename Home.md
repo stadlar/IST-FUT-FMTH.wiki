@@ -4,3 +4,6 @@
 
 ## Viðaukar
 [[Viðauki|Appendix]]
+
+## Spurningar
+- Hvernig verður þessari vinnu viðhaldið
