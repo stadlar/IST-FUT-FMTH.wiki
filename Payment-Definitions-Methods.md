@@ -8,11 +8,10 @@ Possible values are:
 * periodic-payments
 ```
 
-### Payment Initiation
+### [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
 ```
+Description: Creates a payment initiation request at the ASPSP.
 Url: /v1/{payment-service}/{payment-product}
-[post] This method is used to initiate a payment at the ASPSP.
-* Input: paint.001
 ```
 
 ### Payment Information
