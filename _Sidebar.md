@@ -5,6 +5,7 @@
   * [[Responses|Payment-Initiation-Responses]]
   * [[Methods|Payment-Definitions-Methods]]
   * [[Payment Product|Payment-Product]]
+  * [[Request Header|Payment-Request-Header]]
   * [[Examples|Domestic-Payment-Definitions-Examples]]
 * [[Account Overview Definitions|Account-Overview-Definitions]]
   * [[Requirements|Payment-Requirements]]
