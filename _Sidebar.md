@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* [[Payment Definitions|Domestic-Payment-Definitions]]
+* [[Payment Definitions|Payment-Definitions]]
   * [[Requirements|Payment-Requirements]]
   * [[Initiation Flows|Payment-Initiation-Flows]]
   * [[Responses|Payment-Initiation-Responses]]
