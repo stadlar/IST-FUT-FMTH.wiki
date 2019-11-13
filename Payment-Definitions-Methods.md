@@ -22,11 +22,11 @@ PSU-GEO-Location: GEO:52.506931,13.144558
 PSU-User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64; rv:54.0) Gecko/20100101 Firefox/54.0
 Date: Sun, 06 Aug 2017 15:02:37 GMT
 {
-"instructedAmount": {"currency": "EUR", "amount": "123.50"},
-"debtorAccount": {"iban": "DE40100100103307118608"},
-"creditorName": "Merchant123",
-"creditorAccount": {"iban": "DE02100100109307118603"},
-"remittanceInformationUnstructured": "Ref Number Merchant"
+    "instructedAmount": {"currency": "EUR", "amount": "123.50"},
+    "debtorAccount": {"iban": "DE40100100103307118608"},
+    "creditorName": "Merchant123",
+    "creditorAccount": {"iban": "DE02100100109307118603"},
+    "remittanceInformationUnstructured": "Ref Number Merchant"
 }
 
 *Response (OAuth2 SCA approach)*
