@@ -29,7 +29,7 @@ Date: Sun, 06 Aug 2017 15:02:37 GMT
 "remittanceInformationUnstructured": "Ref Number Merchant"
 }
 
-Response in case of an OAuth2 SCA approach with implicitly creating an authorisation sub-resource
+*Response (OAuth2 SCA approach)*
 HTTP/1.x 201 Created
 X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
 ASPSP-SCA-Approach: REDIRECT
