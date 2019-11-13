@@ -14,3 +14,6 @@ All methods in the payment service have the same request header [[Payment Reques
 
 ### Response Header
 All methods in the payment service have the same response header [[Payment Response Header|Payment-Response-Header]].
+
+### Response Body
+All methods in the payment service have the same response body [[Payment Response Body|Payment-Response-Body]]
