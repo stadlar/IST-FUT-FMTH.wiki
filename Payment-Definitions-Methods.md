@@ -40,11 +40,15 @@ Content-Type: application/json
 "transactionStatus": "RCVD",
 "paymentId": "1234-wertiq-983",
 "_links": {
-"scaOAuth": {"href": "https://www.testbank.com/oauth/.well-known/oauth-authorization-server"},
-"self": {"href": "/v1/payments/sepa-credit-transfers/1234-wertiq-983"},
-"status": {"href": "/v1/payments/sepa-credit-transfers/1234-wertiq-983/status"},
-"scaStatus": {"href": "/v1/payments/sepa-credit-transfers/1234-wertiq-983/authorisations/123auth456"}
-}
+    "scaOAuth": {
+        "href": "https://www.testbank.com/oauth/.well-known/oauth-authorization-server"},
+    "self": {
+        "href": "/v1/payments/sepa-credit-transfers/1234-wertiq-983"},
+    "status": {
+        "href": "/v1/payments/sepa-credit-transfers/1234-wertiq-983/status"},
+    "scaStatus": {
+        "href": "/v1/payments/sepa-credit-transfers/1234-wertiq-983/authorisations/123auth456"}
+    }
 }
 ```
 
