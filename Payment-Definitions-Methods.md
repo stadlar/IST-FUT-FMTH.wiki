@@ -9,7 +9,7 @@ Possible values are:
 ```
 
 ### [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
-Creates a payment initiation request at the ASPSP.
+Creates a payment initiation request at the ASPSP. 
 ```
 Url: /v1/{payment-service}/{payment-product}
 
