@@ -16,4 +16,4 @@
   * [[Methods|Account-Methods]]
   * [[Examples|Account-Examples]]
 * [[Scenarios|Scenarios]]
-* [[Appendix|Appendix]]
+* [[Changes to the data model|Data-Model-(Changes)]]
