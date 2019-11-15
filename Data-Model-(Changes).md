@@ -28,11 +28,11 @@ The Account Reference
 | maskedPan                | Max35Text      | Conditional  | Primary Account Number (PAN) of a card in a masked form.                                            |
 | msisdn                   | Max35Text      | Conditional  | An alias to access a payment account via a registered mobile phone number.                          |
 | currency                 | Currency Code  | Optional     | ISO 4217 Alpha 3 currency code                                                                      |
-| claimkey                 | Max35Text      | Conditional  | "This data element contains IBAN+Date in this form. ISKKbbbbsscccccciiiiiiiiix+yyyymmdd.  (
-    b = National bank code
-    s = Branch code
-    c = Account number
-    x = National check digit
-    yyyy = Year
-    mm = Month (01-12)
-    dd = Day"                |
+| claimkey                 | Max35Text      | Conditional  | "This data element contains IBAN+Date in this form. ISKKbbbbsscccccciiiiiiiiix+yyyymmdd. 
+* b = National bank code
+* s = Branch code
+* c = Account number
+* x = National check digit
+* yyyy = Year
+* mm = Month (01-12)
+* dd = Day"                |
