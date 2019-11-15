@@ -6,7 +6,7 @@
 | debtorAccount	         | Account Reference | 			
 | ultimateDebtor         | Max70Text         |  			
 | instructedAmount       | Amount            |		
-| creditorAccount        | Account Reference |
+| creditorAccount        | Account Reference*|
 | creditorAgent	         | BICFI             |
 | creditorName	         | Max70Text         |
 | creditorAddress	 | Address           |
@@ -17,7 +17,7 @@
 | requestedExecutionDate	     | ISODate |
 | requestedExecutionTime	     | ISODateTime |	
 
-## Account Reference
+## Account Reference*
 The Account Reference 
 
 | Attribute                | Type           | Condition    | Description                                                                                         |
