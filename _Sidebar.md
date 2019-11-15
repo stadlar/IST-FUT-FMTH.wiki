@@ -4,7 +4,7 @@
   * [[Initiation Flows|Payment-Initiation-Flows]]
   * [[Responses|Payment-Initiation-Responses]]
   * [[Methods|Payment-Definitions-Methods]]
-    * [[Payment Definitions Payment Initiation|Payment-Definitions-Payment-Initiation]]
+    * [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
   * [[Payment Product|Payment-Product]]
   * [[Request Header|Payment-Request-Header]]
   * [[Response Header|Payment-Response-Header]]
