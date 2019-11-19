@@ -7,6 +7,7 @@
     * [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
     * [[Transaction Status|Payment-Definitions-Transaction-Status]]
     * [[Payment Cancellation|Payment-Definitions-Payment-Cancellation]]
+    * [[Cancellation Authorisation Sub-Resources|Payment-Definitions-Cancellation Authorisation Sub-Resources]]
   * [[Payment Product|Payment-Product]]
   * [[Request Header|Payment-Request-Header]]
   * [[Response Header|Payment-Response-Header]]
