@@ -5,6 +5,7 @@
   * [[Responses|Payment-Initiation-Responses]]
   * [[Methods|Payment-Definitions-Methods]]
     * [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
+    * [[Transaction Status|Payment-Definitions-Payment-Information]]
   * [[Payment Product|Payment-Product]]
   * [[Request Header|Payment-Request-Header]]
   * [[Response Header|Payment-Response-Header]]
