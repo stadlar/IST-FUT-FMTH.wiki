@@ -3,14 +3,14 @@
 ### [[Consent Request on Dedicated Accounts|Account-Definitions-Consent-Request-on-Dedicated-Accounts]]
 Creates an account information consent resource at the ASPSP regarding access to accounts specified in this request
 
-### Consent Request on Account List or without Indication of Accounts|-Definitions-
+### [[Consent Request on Account List or without Indication of Accounts|Account-Definitions-Consent Request on Account List or without Indication of Accounts]]
 This function is supported by the same call as the Consent Request on Dedicated Accounts. The only difference is that the call only contains the "availableAccounts" or “availableAccountsWithBalances” sub attribute within the "access" attribute with value "allAccounts".<br><br>
 In this case the call creates an account information consent resource at the ASPSP to return a list of all available accounts, resp. all available accounts with its balances. For the first of these specific Consent Requests, no assumptions are made for the SCA Approach by this specification, since there are no balances or transaction information contained and this is then not unambigously required by [EBA-RTS]. It is up to the ASPSP to implement the appropriate requirements on customer authentication.
 
-### Get Status Request|Account-Definitions-
+### [[Get Status Request|Account-Definitions-Get-Status-Request]]
 Can check the status of an account information consent resource
 
-### Get Consent Request|Account-Definitions-
+### [[Get Consent Request|Account-Definitions-Get-Consent-Request]]
 Returns the content of an account information consent object. This is returning the data for the TPP especially in cases, where the consent was directly managed between ASPSP and PSU e.g. in a re-direct SCA Approach.
 
 ### [[Delete an Account Information Consent Object|Account-Definitions-Delete an Account Information-Consent-Object]]
