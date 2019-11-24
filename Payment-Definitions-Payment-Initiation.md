@@ -47,6 +47,9 @@ All methods in the payment service have the same response body [[Payment Respons
 | requestedExecution Date                    | ISODate                | n.a.         | n.a.              | n.a.                | n.a.                  |
 | requestedExecution Time                    | ISODateTime            | n.a.         | n.a.              | n.a.                | n.a.                  |
 
+### Response Code
+The HTTP response code equals 201.
+
 #### Example
 ```
 Url: /v1/{payment-service}/{payment-product}
