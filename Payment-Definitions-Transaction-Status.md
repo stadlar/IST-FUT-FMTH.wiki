@@ -5,7 +5,7 @@
 ### Path Parameters
 | Attribute        | Type   | Description                                                                                                            |
 |------------------|--------|------------------------------------------------------------------------------------------------------------------------|
-| payment- service | String | The possible values are “payments”, “bulk-payments” and “periodic-payments”.  See [[Payment-Product\|Payment-Service]] |
+| payment- service | String | The possible values are “payments”, “bulk-payments” and “periodic-payments”.  See [[Payment-Service\|Payment-Service]] |
 | payment- product | String | The addressed payment product endpoint, e.g. for SEPA Credit Transfers (SCT). See [[Payment-Product\|Payment-Product]] |
 | paymentId | String | Resource Identification of the related payment. |
 
