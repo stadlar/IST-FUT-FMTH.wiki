@@ -6,6 +6,7 @@
   * [[Methods|Payment-Definitions-Methods]]
     * [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
     * [[Transaction Status|Payment-Definitions-Transaction-Status]]
+    * [[Get Payment|Payment-Definitions-Get-Payment]]
     * [[Cancellation|Payment-Definitions-Payment-Cancellation]]
     * [[Cancellation Authorisation|Payment-Definitions-Cancellation Authorisation Sub-Resources]]
   * [[Payment Product|Payment-Product]]
