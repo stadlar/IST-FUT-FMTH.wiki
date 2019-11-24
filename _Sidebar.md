@@ -18,7 +18,7 @@
   * [[Responses|Account-Responses]]
   * [[Methods|Account-Methods]]
     * [[Consent Request (single)|Account-Definitions-Consent-Request-on-Dedicated-Accounts]]
-    * [[Consent Request (list)|Account-Definitions-Consent Request on Account 
+    * [[Consent Request (list)|Account-Definitions-Consent Request on Account]]
     * [[Get Status|Account-Definitions-Get-Status-Request]]
     * [[Get Consent|Account-Definitions-Get-Consent-Request]]
     * [[Delete Consent|Account-Definitions-Delete an Account Information-Consent-Object]]
