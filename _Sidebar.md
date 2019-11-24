@@ -35,4 +35,4 @@
     * Read Card Account Transaction List
   * [[Examples|Account-Examples]]
 * [[Scenarios|Scenarios]]
-* [[Changes to the data model|Data-Model-(Changes)]]
+* [[Changes to the data model|Data-Model]]
