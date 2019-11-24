@@ -34,23 +34,18 @@
 | fundsAvailable     | Boolean             | Conditional  | This data element is contained, if supported by the ASPSP, if a funds check has been performed and if the transactionStatus is "ATCT", "ACWC" or "ACCP". |
 
 ### Response Code
-The HTTP response code equals 200.
+The HTTP response code equals 204.
 
 #### Example
 ```
 *Request*
-GET /v1/{payment-service}/{payment-product}/{paymentId}/status
-Accept: application/json
-X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
-Date: Sun, 06 Aug 2017 15:04:07 GMT
+DELETE /v1/{payment-service}/{payment-product}/{paymentId}
+Content-Type application/json
+X-Request-ID 99391c7e-ad88-49ec-a2ad-99ddcb1f7769
+Date Sun, 13 Aug 2017 17:05:37 GMT
 
 *Response*
-HTTP/1.x 200 Ok
-X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
-Date: Sun, 06 Aug 2017 15:04:08 GMT
-Content-Type: application/json
-{
-"transactionStatus": "ACCP",
-"fundsAvailable": true
-}
+HTTP/1.x 204
+X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7769
+Date: Sun, 13 Aug 2017 17:05:38 GMT
 ```
