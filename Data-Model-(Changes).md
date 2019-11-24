@@ -29,3 +29,9 @@ The Account Reference
 | currency                 | Currency Code  | Optional     | ISO 4217 Alpha 3 currency code                                                                      |
 | bban*                 | Max35Text      | Conditional  | This data element contains CLAIMKEY IBAN+Date in this form. ISKKbbbbsscccccciiiiiiiiix+yyyymmdd. <br>* b = National bank code<br>* s = Branch code<br>* c = Account number<br>* x = National check digit<br>* yyyy = Year<br>* mm = Month (01-12)<br>* dd = Day"                |
 * only applicable to creditorAccount
+
+## Describe attributes
+* transactionStatus 
+  * ACCP: Accepted with the technical validation
+  * ACSP: Accepted by the clearing system
+  * ACWC: Accepted with a change
