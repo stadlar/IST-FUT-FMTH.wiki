@@ -24,3 +24,30 @@
 | Attribute     | Type  | Condition  | Description                                                                   |
 |---------------|-------|------------|-------------------------------------------------------------------------------|
 | X-Request-ID  | UUID  | Mandatory  | ID of the request, unique to the call, as determined by the initiating party. |
+
+
+### Response Body
+
+| Attribute          | Type                | Condition    | Description                                                                                                                                              |
+|--------------------|---------------------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| transactionStatus  | Transaction Status  | Mandatory    | In case where the Payment Initiation Request was JSON encoded as defined in Section 5.3.1, the status is returned in this JSON based encoding.           |
+| fundsAvailable     | Boolean             | Conditional  | This data element is contained, if supported by the ASPSP, if a funds check has been performed and if the transactionStatus is "ATCT", "ACWC" or "ACCP". |
+
+#### Example
+```
+*Request*
+GET /v1/{payment-service}/{payment-product}/{paymentId}/status
+Accept: application/json
+X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
+Date: Sun, 06 Aug 2017 15:04:07 GMT
+
+*Response*
+HTTP/1.x 200 Ok
+X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
+Date: Sun, 06 Aug 2017 15:04:08 GMT
+Content-Type: application/json
+{
+"transactionStatus": "ACCP",
+"fundsAvailable": true
+}
+```
