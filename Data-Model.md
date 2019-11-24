@@ -35,3 +35,6 @@ The Account Reference
   * ACCP: Accepted with the technical validation
   * ACSP: Accepted by the clearing system
   * ACWC: Accepted with a change
+  * PDNG: Pending Payment
+  * RCVD: Received
+  * RJCT: Rejected
