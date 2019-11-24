@@ -30,7 +30,7 @@
 
 | Attribute          | Type                | Condition    | Description                                                                                                                                              |
 |--------------------|---------------------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| transactionStatus  | Transaction Status  | Mandatory    | In case where the Payment Initiation Request was JSON encoded as defined in Section 5.3.1, the status is returned in this JSON based encoding.           |
+| transactionStatus  | Transaction Status  | Mandatory    | In case where the Payment Initiation Request was JSON encoded as defined in Section 5.3.1, the status is returned in this JSON based encoding. [[transactionStatus defined|Data-Model-(Changes)#describe-attributes]]           |
 | fundsAvailable     | Boolean             | Conditional  | This data element is contained, if supported by the ASPSP, if a funds check has been performed and if the transactionStatus is "ATCT", "ACWC" or "ACCP". |
 
 #### Example
