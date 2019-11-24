@@ -6,8 +6,8 @@
   * [[Methods|Payment-Definitions-Methods]]
     * [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
     * [[Transaction Status|Payment-Definitions-Transaction-Status]]
-    * [[Payment Cancellation|Payment-Definitions-Payment-Cancellation]]
-    * [[Cancellation Authorisation Sub-Resources|Payment-Definitions-Cancellation Authorisation Sub-Resources]]
+    * [[Cancellation|Payment-Definitions-Payment-Cancellation]]
+    * [[Cancellation Authorisation|Payment-Definitions-Cancellation Authorisation Sub-Resources]]
   * [[Payment Product|Payment-Product]]
   * [[Request Header|Payment-Request-Header]]
   * [[Response Header|Payment-Response-Header]]
@@ -17,16 +17,16 @@
   * [[Initiation Flows|Account-Initiation-Flows]]
   * [[Responses|Account-Responses]]
   * [[Methods|Account-Methods]]
-    * [[Consent Request on Dedicated Accounts|Account-Definitions-Consent-Request-on-Dedicated-Accounts]]
-    * [[Consent Request on Account List or without Indication of Accounts|Account-Definitions-Consent Request on Account 
-    * [[Get Status Request|Account-Definitions-Get-Status-Request]]
-    * [[Get Consent Request|Account-Definitions-Get-Consent-Request]]
-    * [[Delete an Account Information Consent Object|Account-Definitions-Delete an Account Information-Consent-Object]]
-    * [[Read Account List|Account-Definitions-Read-Account-List]]
-    * [[Read Account Details|Account-Definitions-Read-Account-Details]]
+    * [[Consent Request (single)|Account-Definitions-Consent-Request-on-Dedicated-Accounts]]
+    * [[Consent Request (list)|Account-Definitions-Consent Request on Account 
+    * [[Get Status|Account-Definitions-Get-Status-Request]]
+    * [[Get Consent|Account-Definitions-Get-Consent-Request]]
+    * [[Delete Consent|Account-Definitions-Delete an Account Information-Consent-Object]]
+    * [[Read Accounts|Account-Definitions-Read-Account-List]]
+    * [[Read Account|Account-Definitions-Read-Account-Details]]
     * [[Read Balance|Account-Definitions-Read-Balance]]
-    * [[Read Transaction List|Account-Definitions-Read-Transaction-List]]
-    * [[Read Transaction Details|Account-Definitions-Read-Transaction-Details]]
+    * [[Read Transactions|Account-Definitions-Read-Transaction-List]]
+    * [[Read Transaction|Account-Definitions-Read-Transaction-Details]]
     * *Phase 3*
     * Read Card Account List
     * Read Card Account Details
