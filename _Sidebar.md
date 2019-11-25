@@ -33,6 +33,7 @@
     * Read Card Account Details
     * Read Card Account Balance
     * Read Card Account Transaction List
+  * [[Account Header|Account-Request-Header]]
   * [[Examples|Account-Examples]]
 * [[Scenarios|Scenarios]]
 * [[Changes to the data model|Data-Model]]
