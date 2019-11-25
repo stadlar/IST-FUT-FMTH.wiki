@@ -2,7 +2,6 @@
 * [[Payment Definitions|Payment-Definitions]]
   * [[Requirements|Payment-Requirements]]
   * [[Initiation Flows|Payment-Initiation-Flows]]
-  * [[Responses|Payment-Initiation-Responses]]
   * [[Methods|Payment-Definitions-Methods]]
     * [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
     * [[Transaction Status|Payment-Definitions-Transaction-Status]]
@@ -35,5 +34,6 @@
     * Read Card Account Transaction List
   * [[Account Header|Account-Request-Header]]
   * [[Examples|Account-Examples]]
+* [[Responses|Responses]]
 * [[Scenarios|Scenarios]]
 * [[Changes to the data model|Data-Model]]
