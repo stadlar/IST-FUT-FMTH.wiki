@@ -36,6 +36,15 @@
 
 ### Response Header
 
+| Attribute                   | Type     | Condition    | Description                                                                                                                        |
+|-----------------------------|----------|--------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Location                    | String   | Mandatory    | Location of the created resource.                                                                                                  |
+| X-Request-ID                | UUID     | Mandatory    | ID of the request, unique to the call, as determined by the initiating party.                                                      |
+| ASPSP-SCA-Approach          | String   | Conditional  | Possible values are: REDIRECT                                                                                                      |
+| ASPSP-Notification-Support  | Boolean  | Conditional  | true if the ASPSP supports resource status notification services.                                                                  |
+|                             |          |              | false if the ASPSP supports resource status notification in general, but not for the current request.                              |
+| ASPSP-Notification-Content  | String   | Conditional  | The string has the form status=X1, …, Xn where Xi is one of the constants SCA, PROCESS, LAST and where constants are not repeated. |
+
 ### Response Body
 
 ### Response Code
