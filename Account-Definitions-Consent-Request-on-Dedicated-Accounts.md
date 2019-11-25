@@ -23,6 +23,15 @@
 
 ### Request Body
 
+| Attribute                  | Type            | Condition  | Description                                                                                                                                              |
+|----------------------------|-----------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| access                     | Account Access  | Mandatory  | Requested access services.                                                                                                                               |
+| recurringIndicator         | Boolean         | Mandatory  | true, if the consent is for recurring access to the account data. false, if the consent is for one access to the account data                            |
+| validUntil                 | ISODate         | Mandatory  | This parameter is requesting a valid until date for the requested consent. The content is the local ASPSP date in ISODate Format, e.g. 2017-10-30.       |
+| frequencyPerDay            | Integer         | Mandatory  | This field indicates the requested maximum frequency for an access without PSU involvement per day. For a one-off access, this attribute is set to "1".  |
+| combinedService Indicator  | Boolean         | Mandatory  | If true indicates that a payment initiation service will be addressed in the same "session".                                                             |
+
+
 ## Response
 
 ### Response Header
