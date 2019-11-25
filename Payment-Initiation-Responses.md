@@ -1,9 +1,12 @@
 ## Responses
 
 | Code  | Key | Description |
-| ------------- |-------------|-------------|
-| 201 | CREATED_201_PaymentInitiation | | 			
-| 400 | BAD_REQUEST_400_PIS | |
+| ----- |-------------|-------------|
+| 200   | Ok          | PUT, GET Response Codes |
+| 201   | Created     | POST response code where Payment Initiation or Consent Request was correctly performed. | 
+| 202   | Accepted    | DELETE response code, where a payment resource can be cancelled in general, but where a cancellation authorisation is needed in addition. | 	
+| 204   | No Content  | DELETE response code where a consent resource was successfully deleted. The code indicates that the request was performed, but no content was returned |
+| 400 | BAD_REQUEST_400_PIS |  |
 | 401 | UNAUTHORIZED_401_PIS | |
 | 403 | FORBIDDEN_403_PIS | |
 | 404 | NOT_FOUND_404_PIS | |
