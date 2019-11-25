@@ -64,5 +64,45 @@ HTTP Response Code equals 201.
 
 #### Example
 ```
+POST /v1/consents
 
+*Request*
+Content-Type: application/json
+X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7756
+PSU-IP-Address: 192.168.8.78
+PSU-User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64; rv:54.0) Gecko/20100101 Firefox/54.0
+Date: Sun, 06 Aug 2017 15:05:37 GMT
+{
+  "access": {
+  "balances": [
+    { "iban": "DE40100100103307118608" },
+    { "iban": "DE02100100109307118603", "currency": "USD"},
+    { "iban": "DE67100100101306118605" }
+  ],
+  "transactions": [
+    { "iban": "DE40100100103307118608" },
+    { "maskedPan": "123456xxxxxx1234" }
+  ]
+},
+"recurringIndicator": true,
+"validUntil": "2017-11-01",
+"frequencyPerDay": "4"
+}
+
+*Response*
+HTTP/1.x 201 Created
+X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
+ASPSP-SCA-Approach: REDIRECT
+Date: Sun, 06 Aug 2017 15:05:47 GMT
+Location: "v1/consents/1234-wertiq-983"
+Content-Type: application/json
+{
+  "consentStatus": "received",
+  "consentId": "1234-wertiq-983",
+  "_links": {
+    "scaRedirect": {"href": "https://www.testbank.com/authentication/1234-wertiq-983"},
+    "status": {"href": "/v1/consents/1234-wertiq-983/status"},
+    "scaStatus": {"href": "v1/consents/1234-wertiq-983/ authorisations/123auth567"}
+  }
+}
 ```
