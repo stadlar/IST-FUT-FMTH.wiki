@@ -40,6 +40,8 @@
 
 ### Response Code
 
+HTTP Response Code equals 201.
+
 #### Example
 ```
 
