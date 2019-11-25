@@ -18,6 +18,9 @@
 | TPP-Redirect-URI                      | String   | Conditional  | URI of the TPP, where the transaction flow shall be redirected to after a Redirect. Mandated for the Redirect SCA Approach (including OAuth2 SCA approach), specifically when TPP-Redirect-Preferred equals "true". See Section 4.8 for further requirements on this header. Always use this header field. |
 | TPP-Nok-Redirect-URI                  | String   | Optional     |                                                                                                                                                                                                                                                                                                            |
 | TPP-Explicit-Authorisation-Preferred  | Boolean  | Optional     | If it equals "true", the TPP prefers to start the authorisation process separately, e.g. because of the usage of a signing basket. This preference might be ignored by the ASPSP, if a signing basket is not supported as functionality.                                                                   |
+| TPP-Notification-URI                  | String   | Optional     | URI for the Endpoint of the TPP-API to which the status of the consent should be sent.                                                                                                                                                                                                                     |
+| TPP-Notification-Content-Preferred    | String   | Optional     | The string has the form. status=X1, …, Xn where Xi is one of the constants SCA.                                                                                                                                                                                                                            |
+
 
 ## Response
 
