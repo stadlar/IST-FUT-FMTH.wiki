@@ -21,6 +21,7 @@
 | TPP-Notification-URI                  | String   | Optional     | URI for the Endpoint of the TPP-API to which the status of the consent should be sent.                                                                                                                                                                                                                     |
 | TPP-Notification-Content-Preferred    | String   | Optional     | The string has the form. status=X1, …, Xn where Xi is one of the constants SCA.                                                                                                                                                                                                                            |
 
+### Request Body
 
 ## Response
 
