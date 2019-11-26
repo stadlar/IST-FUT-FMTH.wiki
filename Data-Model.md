@@ -26,7 +26,7 @@ The Account Reference
 | pan                      | Max35Text      | Conditional  | Primary Account Number (PAN) of a card, can be tokenised by the ASPSP due to PCI DSS requirements.  |
 | maskedPan                | Max35Text      | Conditional  | Primary Account Number (PAN) of a card in a masked form.                                            |
 | currency                 | Currency Code  | Optional     | ISO 4217 Alpha 3 currency code                                                                      |
-| bban*                 | Max35Text      | Conditional  | This data element contains CLAIMKEY IBAN+Date in this form. ISKKbbbbsscccccciiiiiiiiix+yyyymmdd. <br>* b = National bank code<br>* I = ISK Kennitala<br>* s = Branch code<br>* c = Account number<br>* x = National check digit<br>* yyyy = Year<br>* mm = Month (01-12)<br>* dd = Day"                |
+| bban*                 | Max35Text      | Conditional  | This data element contains CLAIMKEY IBAN+Date in this form. ISKKbbbbsscccccciiiiiiiiix+yyyymmdd. <br>* b = National bank code<br>* i = ISK Kennitala<br>* s = Branch code<br>* c = Account number<br>* x = National check digit<br>* yyyy = Year<br>* mm = Month (01-12)<br>* dd = Day"                |
 * only applicable to creditorAccount
 
 ## Describe attributes
