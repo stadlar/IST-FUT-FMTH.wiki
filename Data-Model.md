@@ -31,10 +31,13 @@ The Account Reference
 * only applicable to creditorAccount
 
 ## Describe attributes
-* transactionStatus 
-  * ACCP: Accepted with the technical validation
+
+* account-id: GUID pointing to IBAN
+| Attribute | Description |
+| --------- | ----------- |
+| transactionStatus |   * ACCP: Accepted with the technical validation
   * ACSP: Accepted by the clearing system
   * ACWC: Accepted with a change
   * PDNG: Pending Payment
   * RCVD: Received
-  * RJCT: Rejected
+  * RJCT: Rejected |
