@@ -32,12 +32,7 @@ The Account Reference
 
 ## Describe attributes
 
-* account-id: GUID pointing to IBAN
 | Attribute | Description |
 | --------- | ----------- |
-| transactionStatus |   * ACCP: Accepted with the technical validation
-  * ACSP: Accepted by the clearing system
-  * ACWC: Accepted with a change
-  * PDNG: Pending Payment
-  * RCVD: Received
-  * RJCT: Rejected |
+| transactionStatus | ACCP: Accepted with the technical validation<br>ACSP: Accepted by the clearing system<br>ACWC: Accepted with a change<br>PDNG: Pending Payment<br>RCVD: Received<br>RJCT: Rejected |
+| account-id | GUID pointing to IBAN| 
