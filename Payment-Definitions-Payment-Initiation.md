@@ -22,12 +22,12 @@ All methods in the payment service have the same response body [[Payment Respons
 # Single Payment
 - Icelandic Domestic Credit Transfer
   - Account -> Account
-- Domestic Claim Payment
+- Icelandic Domestic Claim Payment
   - Account -> Claim
-- Domestic Card Topup
+- Icelandic Domestic Card Topup
   - Account -> Credit card
 
-| Data Element                               | Type                   | Icelandic Domestic Credit Transfer  | SCT INST EU Core  | Target2 Paym. Core  | Cross Border CT Core  |
+| Data Element                               | Type                   | SCT Core  | SCT INST Core  | Target2 Paym. Core  | Cross Border CT Core  |
 |--------------------------------------------|------------------------|--------------|-------------------|---------------------|-----------------------|
 | endToEnd Identification                    | Max35Text              | optional     | optional          | optional            | n.a.                  |
 | debtorAccount (incl. type)                 | Account Reference      | mandatory    | mandatory         | mandatory           | mandatory             |
