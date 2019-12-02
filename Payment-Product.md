@@ -7,5 +7,5 @@ Possible values are:
 ```
 
 ### Icelandic Domestic Credit Transfer
-* endToEndIdentification (Max35Text): *optional*
-* 
+- endToEndIdentification (Max35Text): *optional*
+- 
