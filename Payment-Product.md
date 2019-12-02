@@ -7,5 +7,8 @@ Possible values are:
 ```
 
 ### Icelandic Domestic Credit Transfer
-- endToEndIdentification (Max35Text): *optional*
-- 
+* **endToEndIdentification** (Max35Text): **optional**
+* **debtorAccount** (incl. type) (Account Reference): **mandatory**
+* **instructedAmount** (inc. Curr.) (Amount): **mandatory**
+* **creditorAccount** (Account Reference): **mandatory**
+* **remittanceInformationUnstructured** (Max140Text): **optional**
