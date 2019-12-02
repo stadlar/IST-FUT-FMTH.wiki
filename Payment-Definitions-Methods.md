@@ -1,13 +1,5 @@
 ## Payment Methods
 
-### Payment Service
-```
-Possible values are:
-* payments
-* bulk-payments
-* periodic-payments
-```
-
 ### [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
 Creates a payment initiation request at the ASPSP. 
 
