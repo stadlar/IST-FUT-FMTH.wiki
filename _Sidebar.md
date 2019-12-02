@@ -8,6 +8,7 @@
     * [[Get Payment|Payment-Definitions-Get-Payment]]
     * [[Cancellation|Payment-Definitions-Payment-Cancellation]]
     * [[Cancellation Authorisation|Payment-Definitions-Cancellation Authorisation Sub-Resources]]
+  * [[Payment Service|Payment-Service]]
   * [[Payment Product|Payment-Product]]
   * [[Request Header|Payment-Request-Header]]
   * [[Response Header|Payment-Response-Header]]
