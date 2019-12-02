@@ -12,3 +12,8 @@ Possible values are:
 * **instructedAmount** (inc. Curr.) (Amount): **mandatory**
 * **creditorAccount** (Account Reference): **mandatory**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
+
+#### Example
+```
+Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
+```
