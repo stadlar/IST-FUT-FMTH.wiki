@@ -35,4 +35,5 @@ The Account Reference
 | --------- | ----------- |
 | transactionStatus | ACCP: Accepted with the technical validation<br>ACSP: Accepted by the clearing system<br>ACWC: Accepted with a change<br>PDNG: Pending Payment<br>RCVD: Received<br>RJCT: Rejected |
 | account-id | GUID pointing to IBAN| 
-| executionRule | *following*: If execute date is bank holiday or weekend then execute on next day<br> *preceding*: If execute date is bank holiday or weekend then execute on previous day |
+| executionRule | **following**: If execute date is bank holiday or weekend then execute on next day<br> **preceding**: If execute date is bank holiday or weekend then execute on previous day |
+| frequency | The following values are available: "Daily", "Weekly", "EveryTwoWeeks", "Monthly", "EveryTwoMonths", "Quarterly", "SemiAnnual", "Annual" |
