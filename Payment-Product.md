@@ -12,6 +12,7 @@ Possible values are:
 * **instructedAmount** (inc. Curr.) (Amount): **mandatory**
 * **creditorAccount** (Account Reference): **mandatory**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
+* **purposeCode** (Purpose Code): **optional**
 
 #### Example
 ```
@@ -31,6 +32,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
 * **instructedAmount** (inc. Curr.) (Amount): **mandatory**
 * **creditorAccount** (Account Reference): **mandatory**
+* **purposeCode** (Purpose Code): **optional**
 
 #### Example
 ```
@@ -51,6 +53,7 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
 * **creditorAccount** (Account Reference): **mandatory**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
 * **ultimateCreditor** (Max140Text): **optional**
+* **purposeCode** (Purpose Code): **optional**
 
 #### Example 1
 ```
