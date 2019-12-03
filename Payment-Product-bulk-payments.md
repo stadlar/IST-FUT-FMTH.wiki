@@ -5,6 +5,10 @@ Possible values are:
 * Icelandic Domestic Claim Payment (Account -> Claim)
 * Icelandic Domestic Card Top-up (Account -> Credit card)
 ```
+### Attributes/Rules
+* **paymentInformationId**: 
+  * **New**: batch is created
+  * **Existing**: Transactions are added to existing batch
 
 ### Icelandic Domestic Credit Transfer
 * **paymentInformationId** (Max35Text): **optional**
