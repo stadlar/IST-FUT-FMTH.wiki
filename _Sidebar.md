@@ -11,6 +11,7 @@
   * [[Payment Service|Payment-Service]]
   * [[Payment Product|Payment-Product]]
     * [[Bulk Payments|Payment-Product-bulk-payments]]
+    * [[Periodic Payments|Payment-Product-periodic-payments]]
   * [[Request Header|Payment-Request-Header]]
   * [[Response Header|Payment-Response-Header]]
   * [[Examples|Domestic-Payment-Definitions-Examples]]
