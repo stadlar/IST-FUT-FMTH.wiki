@@ -60,7 +60,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-card-deposit
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
-    "creditorAccount": {"maskedPan": "4512-****-****-1234"},
+    "creditorAccount": {"maskedPan": "4512********1234"},
     "ultimateCreditor": "123456-1234"
 }
 ```
