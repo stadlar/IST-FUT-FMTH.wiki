@@ -1,7 +1,6 @@
 ## Payment Service
-```
-Possible values are:
-* payments
-* bulk-payments
+
+### Available payment services are:
+* [[Payments|Payment-Product]]
+* [[Bulk Payments|Payment-Product-bulk-payments]]
 * periodic-payments
-```
