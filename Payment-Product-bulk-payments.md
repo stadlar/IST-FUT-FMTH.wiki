@@ -7,22 +7,28 @@ Possible values are:
 ```
 
 ### Icelandic Domestic Credit Transfer
-* **endToEndIdentification** (Max35Text): **optional**
+*  **batchBookingPreferred** (Boolean): **optional**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
-* **instructedAmount** (inc. Curr.) (Amount): **mandatory**
-* **creditorAccount** (Account Reference): **mandatory**
-* **remittanceInformationUnstructured** (Max140Text): **optional**
+* **requestedExecutionDate** (ISODate): **optional**
+* **requestedExecutionTime** (ISODateTime): **optional**
+* **payments* (Bulk Entry): **mandatory** Same structure as [[Payment Product|Payment-Product]] except (debtorAccount,requestedExecutionDate and requestedExecutionTime)
 
 #### Example
 ```
-Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
+Url: /v1/bulk-payments/icelandic-domestic-credit-transfer
 
 {
-    "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
-    "instructedAmount": {"currency": "ISK", "amount": "555"},
+    "batchBookingPreferred": true,
     "debtorAccount": {"iban": "IS40100100103307118608"},
-    "creditorAccount": {"iban": "IS02100100109307118603"},
-    "remittanceInformationUnstructured": "Ref Number Merchant"
+    "requestedExecutionDate": "2020-08-01",
+    "payments": [
+      {
+        "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
+        "instructedAmount": {"currency": "ISK", "amount": "555"},
+        "creditorAccount": {"iban": "IS02100100109307118603"},
+        "remittanceInformationUnstructured": "Ref Number Merchant"
+      }
+    ]
 }
 ```
 
