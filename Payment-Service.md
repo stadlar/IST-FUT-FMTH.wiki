@@ -3,4 +3,4 @@
 ### Available payment services are:
 * [[Payments|Payment-Product]]
 * [[Bulk Payments|Payment-Product-bulk-payments]]
-* periodic-payments
+* [[Periodic Payments|Payment-Product-periodic-payments]]
