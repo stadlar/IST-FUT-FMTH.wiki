@@ -15,7 +15,7 @@ Possible values are:
 
 #### Example
 ```
-Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
+Url: /v1/periodic-payments/icelandic-domestic-credit-transfer
 
 {
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
@@ -34,7 +34,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 
 #### Example
 ```
-Url: /v1/{payment-service}/icelandic-domestic-claim-payment
+Url: /v1/periodic-payments/icelandic-domestic-claim-payment
 
 {
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
@@ -54,7 +54,7 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
 
 #### Example 1
 ```
-Url: /v1/{payment-service}/icelandic-domestic-credit-card-deposit
+Url: /v1/periodic-payments/icelandic-domestic-credit-card-deposit
 
 {
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
@@ -67,7 +67,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-card-deposit
 
 #### Example 2
 ```
-Url: /v1/{payment-service}/icelandic-domestic-credit-card-deposit
+Url: /v1/periodic-payments/icelandic-domestic-credit-card-deposit
 
 {
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
