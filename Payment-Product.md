@@ -18,6 +18,7 @@ Possible values are:
 * **purposeCode** (Purpose Code): **optional**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
+* **partialPayment** (Boolean): **optional**
 
 
 #### Example
@@ -45,6 +46,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 * **purposeCode** (Purpose Code): **optional**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
+* **partialPayment** (Boolean): **optional**
 
 #### Example
 ```
@@ -70,6 +72,7 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
 * **purposeCode** (Purpose Code): **optional**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
+* **partialPayment** (Boolean): **optional**
 
 #### Example 1
 ```
