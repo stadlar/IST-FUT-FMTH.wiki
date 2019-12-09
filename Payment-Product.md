@@ -57,6 +57,7 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
     "creditorAccount": {"bban": "02100100109307118603"},
+    "claimpayment" : {"partialPayment": true, "claimkey": "02100100109307118603"}
 }
 ```
 
