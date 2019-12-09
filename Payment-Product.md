@@ -17,6 +17,7 @@ Possible values are:
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
+* **remittanceInformationStructured** (Remittance): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **n/a**
 
@@ -45,6 +46,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
+* **remittanceInformationStructured** (Remittance): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **mandatory**
 
@@ -72,6 +74,7 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
+* **remittanceInformationStructured** (Remittance): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **n/a**
 
