@@ -56,6 +56,15 @@ GET /v1/accounts/{account-id} {query-parameters}
       "product": "Multicurrency Account",
       "cashAccountType": "CACC",
       "name": "Aggregation Account",
+      "balances": [
+        {
+          "balanceType": "interimBooked",
+          "balanceAmount": { "currency": "EUR", "amount": "14355.78" }
+        },{
+          "balanceType": "nonInvoiced",
+          "balanceAmount": { "currency": "EUR", "amount": "4175.86" }
+        }
+      ],
       "_links": {
         "balances": {"href": "/v1/accounts/3dc3d5b3-7023-4848-9853-f5400a64e80f/balances"},
         "transactions": {"href": "/v1/accounts/3dc3d5b3-7023-4848-9853-f5400a64e80f/transactions"}
