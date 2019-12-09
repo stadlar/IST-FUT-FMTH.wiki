@@ -9,10 +9,16 @@ Possible values are:
 ### Icelandic Domestic Credit Transfer
 * **endToEndIdentification** (Max35Text): **optional**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
+* **debtorId** (Max35Text): **optional**
+* **ultimateDebtor** (Max70Text): **optional**
 * **instructedAmount** (inc. Curr.) (Amount): **mandatory**
 * **creditorAccount** (Account Reference): **mandatory**
-* **remittanceInformationUnstructured** (Max140Text): **optional**
+* **creditorId** (Max35Text): **optional**
+* **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
+* **remittanceInformationUnstructured** (Max140Text): **optional**
+* **requestedExecution** (Date ISODate): **optional**
+
 
 #### Example
 ```
@@ -30,9 +36,15 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 ### Icelandic Domestic Claim Payment (Account -> Claim)
 * **endToEndIdentification** (Max35Text): **optional**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
+* **debtorId** (Max35Text): **optional**
+* **ultimateDebtor** (Max70Text): **optional**
 * **instructedAmount** (inc. Curr.) (Amount): **mandatory**
 * **creditorAccount** (Account Reference): **mandatory**
+* **creditorId** (Max35Text): **optional**
+* **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
+* **remittanceInformationUnstructured** (Max140Text): **optional**
+* **requestedExecution** (Date ISODate): **optional**
 
 #### Example
 ```
@@ -49,11 +61,15 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
 ### Icelandic Domestic Credit Card Deposit (Account -> Credit card)
 * **endToEndIdentification** (Max35Text): **optional**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
+* **debtorId** (Max35Text): **optional**
+* **ultimateDebtor** (Max70Text): **optional**
 * **instructedAmount** (inc. Curr.) (Amount): **mandatory**
 * **creditorAccount** (Account Reference): **mandatory**
-* **remittanceInformationUnstructured** (Max140Text): **optional**
-* **ultimateCreditor** (Max140Text): **optional**
+* **creditorId** (Max35Text): **optional**
+* **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
+* **remittanceInformationUnstructured** (Max140Text): **optional**
+* **requestedExecution** (Date ISODate): **optional**
 
 #### Example 1
 ```
