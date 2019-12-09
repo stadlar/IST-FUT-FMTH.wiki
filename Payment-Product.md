@@ -47,7 +47,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 * **purposeCode** (Purpose Code): **optional**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
-* **partialPayment** (Boolean): **optional**
+* **partialPayment** (Boolean): **mandatory**
 
 #### Example
 ```
