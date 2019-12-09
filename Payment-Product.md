@@ -16,8 +16,7 @@ Possible values are:
 * **creditorId** (Max35Text): **optional**
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
-* **remittanceInformationUnstructured** (Max140Text): **optional**
-* **remittanceInformationStructured** (Remittance): **optional**
+* **remittanceInformationUnstructuredArray** (Array of Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **n/a**
 
@@ -45,8 +44,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 * **creditorId** (Max35Text): **optional**
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
-* **remittanceInformationUnstructured** (Max140Text): **optional**
-* **remittanceInformationStructured** (Remittance): **optional**
+* **remittanceInformationUnstructuredArray** (Array of Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **mandatory**
 
