@@ -40,7 +40,8 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 * **debtorId** (Max35Text): **optional**
 * **ultimateDebtor** (Max70Text): **optional**
 * **instructedAmount** (inc. Curr.) (Amount): **mandatory**
-* **creditorAccount** (Account Reference): **mandatory**
+* **creditorAccount** (Account Reference): **conditional**
+* **claimpayment** (Claim Reference): **conditional**
 * **creditorId** (Max35Text): **optional**
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
@@ -56,7 +57,10 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
+
     "creditorAccount": {"bban": "02100100109307118603"},
+    "partialPayment": true,
+  
     "claimpayment" : {"partialPayment": true, "claimkey": "02100100109307118603"}
 }
 ```
