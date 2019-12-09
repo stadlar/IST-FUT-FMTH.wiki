@@ -15,7 +15,7 @@ Possible values are:
 * **batchBookingPreferred** (Boolean): **optional**
 * **requestedExecutionDate** (ISODate): **optional**
 * **requestedExecutionTime** (ISODateTime): **optional**
-* **payments* (Bulk Entry): **mandatory** Same structure as [[Payment Product|Payment-Product]] except (requestedExecutionDate and requestedExecutionTime)
+* **payments** (Bulk Entry): **mandatory** Same structure as [[Payment Product|Payment-Product]] except (requestedExecutionDate and requestedExecutionTime)
 
 #### Example
 ```
@@ -42,7 +42,7 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-transfer
 * **batchBookingPreferred** (Boolean): **optional**
 * **requestedExecutionDate** (ISODate): **optional**
 * **requestedExecutionTime** (ISODateTime): **optional**
-* **payments* (Bulk Entry): **mandatory** Same structure as [[Payment Product|Payment-Product]] except (requestedExecutionDate and requestedExecutionTime)
+* **payments** (Bulk Entry): **mandatory** Same structure as [[Payment Product|Payment-Product]] except (requestedExecutionDate and requestedExecutionTime)
 
 #### Example
 ```
@@ -68,7 +68,7 @@ Url: /v1/bulk-payments/icelandic-domestic-claim-payment
 * **batchBookingPreferred** (Boolean): **optional**
 * **requestedExecutionDate** (ISODate): **optional**
 * **requestedExecutionTime** (ISODateTime): **optional**
-* **payments* (Bulk Entry): **mandatory** Same structure as [[Payment Product|Payment-Product]] except (requestedExecutionDate and requestedExecutionTime)
+* **payments** (Bulk Entry): **mandatory** Same structure as [[Payment Product|Payment-Product]] except (requestedExecutionDate and requestedExecutionTime)
 
 #### Example 1
 ```
