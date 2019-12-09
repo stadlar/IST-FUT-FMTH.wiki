@@ -37,3 +37,10 @@ The Account Reference
 | account-id | GUID pointing to IBAN| 
 | executionRule | **following**: If execute date is bank holiday or weekend then execute on next day<br> **preceding**: If execute date is bank holiday or weekend then execute on previous day |
 | frequency | The following values are available: "Daily", "Weekly", "EveryTwoWeeks", "Monthly", "EveryTwoMonths", "Quarterly", "SemiAnnual", "Annual" |
+
+## remittanceInformationUnstructuredArray
+| Code | Description | Example |
+| ---- | ----------- | ------- |
+| BOTH | Text is visible to both payment sender and payment receiver | BOTH=Full payment |
+| SENDER  | Text is only visible to sender | SENDER=Invoice number |
+  
