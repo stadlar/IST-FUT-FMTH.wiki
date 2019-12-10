@@ -39,8 +39,15 @@ The Account Reference
 | frequency | The following values are available: "Daily", "Weekly", "EveryTwoWeeks", "Monthly", "EveryTwoMonths", "Quarterly", "SemiAnnual", "Annual" |
 
 ## remittanceInformationUnstructuredArray
-| Code | Description | Example |
-| ---- | ----------- | ------- |
-| BOTH | Text is visible to both payment sender and payment receiver | BOTH=Full payment |
-| SENDER  | Text is only visible to sender | SENDER=Invoice number |
-  
+```
+*short*
+{"short": "Short description"}
+
+*ref*
+{"ref": "Invoice 1234567890"}
+```
+| Code | Description |
+| ---- | ----------- |
+| short | Text is visible to both payment sender and payment receiver |
+| ref   | Text is visible to both payment sender and payment receiver and contains reference |
+| desc  | Text is only visible to the sender and contains longer description |
