@@ -30,6 +30,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
     "creditorAccount": {"iban": "IS02100100109307118603"},
+    "purposeCode": "Transfer",
     "remittanceInformationUnstructured": "Description visible to debtor and creditor", // Payment description
     "remittanceInformationStructuredArray": [
       { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
@@ -60,8 +61,13 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
-    "creditorAccount": {"bban": "02100100109307118603"},
-    "partialPayment": true
+    "creditorAccount": {"bban": "02100100109307118603+20191201"},
+    "ultimateDebtor": "123456-1234",
+    "partialPayment": true,
+    "purposeCode": "My code",
+    "remittanceInformationStructuredArray": [
+      { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" }
+    ]
 }
 ```
 
@@ -88,7 +94,13 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-card-deposit
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
     "creditorAccount": {"maskedPan": "4512********1234"},
-    "ultimateCreditor": "123456-1234"
+    "ultimateCreditor": "1234561239",
+    "ultimateDebtor": "1234561239",
+    "remittanceInformationUnstructured": "Description visible to debtor and creditor", // Payment description
+    "remittanceInformationStructuredArray": [
+      { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
+      { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456780" } 
+    ]
 }
 ```
 
@@ -100,6 +112,11 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-card-deposit
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
-    "creditorAccount": {"pan": "1234567890"}
+    "creditorAccount": {"pan": "1234567890"},
+    "remittanceInformationUnstructured": "Description visible to debtor and creditor", 
+    "remittanceInformationStructuredArray": [
+      { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
+      { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456780" } 
+    ]
 }
 ```
