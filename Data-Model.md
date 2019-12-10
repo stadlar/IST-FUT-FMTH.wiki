@@ -41,10 +41,10 @@ The Account Reference
 ## remittanceInformationUnstructuredArray
 ```
 *short*
-{"short": "Short description"}
+{"type": "short", "text": "Short description"}
 
 *ref*
-{"ref": "Invoice 1234567890"}
+{"type": "ref", "text": "Invoice 1234567890"}
 ```
 | Code | Description |
 | ---- | ----------- |
