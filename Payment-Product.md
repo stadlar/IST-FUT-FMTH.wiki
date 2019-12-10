@@ -33,7 +33,11 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
     "remittanceInformationUnstructuredArray": [
       {"type": "short", "text": "Takk fyrir lánið siggi"},
       {"type": "ref", "text": "Lánanúmer 1234567890"},
-      {"type": "desc", "texti": "Minn texti"}
+      {"type": "desc", "texti": "Minn texti"},
+
+      "short=Takk fyrir lánið siggi",
+      "ref=Lánanúmer 1234567890",
+      "desc=Minn texti"
     ]
 }
 ```
