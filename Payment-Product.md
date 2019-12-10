@@ -30,7 +30,11 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
     "creditorAccount": {"iban": "IS02100100109307118603"},
-    "remittanceInformationUnstructured": "Ref Number Merchant"
+    "remittanceInformationUnstructuredArray": [
+      {"type": "short", "text": "Takk fyrir lánið siggi"},
+      {"type": "ref", "text": "Lánanúmer 1234567890"},
+      {"type": "desc", "texti": "Minn texti"}
+    ]
 }
 ```
 
