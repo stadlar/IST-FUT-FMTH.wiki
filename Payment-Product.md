@@ -30,9 +30,10 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
     "creditorAccount": {"iban": "IS02100100109307118603"},
-    "remittanceInformationUnstructured": "Description visible to both",
-    "remittanceInformationUnstructuredArray": [
-      {"referencetype": "invoice", "referenceissuer": "12345678", "reference": "12345678"}, 
+    "remittanceInformationUnstructured": "Description visible to debtor and creditor", // Payment description
+    "remittanceInformationStructuredArray": [
+      { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
+      { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456780" } 
     ]
 }
 ```
