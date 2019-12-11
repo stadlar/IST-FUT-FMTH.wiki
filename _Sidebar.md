@@ -1,6 +1,5 @@
 * [[Home|Home]]
 * [[Payment Definitions|Payment-Definitions]]
-  * [[Requirements|Payment-Requirements]]
   * [[Initiation Flows|Payment-Initiation-Flows]]
   * [[Methods|Payment-Definitions-Methods]]
     * [[Payment Initiation|Payment-Definitions-Payment-Initiation]]
