@@ -17,8 +17,8 @@ Only JSON is supported
 | purposeCode                            | Purpose Code        | Optional      | n.a.          | n.a.          |  |
 | remittanceInformation<br>UnstructuredArray | Array of Max140Text | Optional      | Optional      | Optional      |  |
 | remittanceInformation<br>UnStructured      | Max140Text          | Optional      | n.a.          | Optional      |  |
-| requestedExecutionDate                 | ISODate             | Optional      | Optional      | Optional      |  |
-| requestedExecutionTime                 | ISODateTime         | n.a.          | n.a.          | n.a.          |  |
+| requested<br>ExecutionDate                 | ISODate             | Optional      | Optional      | Optional      |  |
+| requested<br>ExecutionTime                 | ISODateTime         | n.a.          | n.a.          | n.a.          |  |
 | partialPayment                         | Boolean             | n.a.          | Mandatory     | n.a.          |  |
 
 **partialPayment** describes the behavior when the payment product offers a partial payment for a claim. 
