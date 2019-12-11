@@ -1,12 +1,12 @@
 ## Payment Product
 ```
-Possible values are:
-* Icelandic Domestic Credit Transfer (Account -> Account)
-* Icelandic Domestic Claim Payment (Account -> Claim)
-* Icelandic Domestic Card Top-up (Account -> Credit card)
+Possible values for Icelandic Domestic products are:
+* Credit Transfer (Account -> Account)
+* Claim Payment (Account -> Claim)
+* Credit Card Deposit (Account -> Credit card)
 ```
 
-### Icelandic Domestic Credit Transfer
+### Credit Transfer
 * **endToEndIdentification** (Max35Text): **optional**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
 * **debtorId** (Max35Text): **optional**
@@ -16,6 +16,7 @@ Possible values are:
 * **creditorId** (Max35Text): **optional**
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
+* **remittanceInformationUnstructured** (Max140Text): **optional**
 * **remittanceInformationUnstructuredArray** (Array of Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **n/a**
