@@ -51,15 +51,18 @@ The Account Reference
 | frequency | The following values are available: "Daily", "Weekly", "EveryTwoWeeks", "Monthly", "EveryTwoMonths", "Quarterly", "SemiAnnual", "Annual" |
 
 ## remittanceInformationUnstructuredArray
-```
-*short*
-{"type": "short", "text": "Short description"}
-
-*ref*
-{"type": "ref", "text": "Invoice 1234567890"}
-```
 | Code | Description |
 | ---- | ----------- |
 | short | Text is visible to both payment sender and payment receiver |
 | ref   | Text is visible to both payment sender and payment receiver and contains reference |
 | desc  | Text is only visible to the sender and contains longer description |
+
+## balanceType
+| Code | Description (Icelandic) |
+| ---- | ----------- |
+| closingBooked | Dagslokastaða |
+| expected      | Á leiðinni (ekki staða) |
+| authorised    | Til ráðstöfunar |
+| interimAvailable | Til ráðstöfunar svæðið "creditLimitIncluded" sem sett sem true |
+| interimBooked | Staða án heimildar |
+| forwardAvailable | Staða miðað við “reference date” |
