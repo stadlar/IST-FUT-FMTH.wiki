@@ -53,7 +53,7 @@ GET /v1/accounts/{account-id} {query-parameters}
       "resourceId": "3dc3d5b3-7023-4848-9853-f5400a64e80f",
       "iban": "FR7612345987650123456789014",
       "currency": "ISK",
-      "product": "Multicurrency Account",
+      "product": "Current Account",
       "cashAccountType": "CACC",
       "name": "Aggregation Account",
       "status": "enabled",
@@ -61,10 +61,10 @@ GET /v1/accounts/{account-id} {query-parameters}
       "balances": [
         {
           "balanceType": "authorised",
-          "balanceAmount": { "currency": "EUR", "amount": "14355.78" }
+          "balanceAmount": { "currency": "ISK", "amount": "14355" }
         },{
           "balanceType": "openingBooked",
-          "balanceAmount": { "currency": "EUR", "amount": "4175.86" }
+          "balanceAmount": { "currency": "ISK", "amount": "4175" }
         }
       ],
       "_links": {
