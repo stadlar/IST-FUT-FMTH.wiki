@@ -64,8 +64,17 @@ Content-Type: application/json
     "transactionAmount": {"currency": "EUR", "amount": "-256.67"},
     "bookingDate": "2017-10-25",
     "valueDate": "2017-10-26",
-    "remittanceInformationUnstructured": "Example 1",
+    "purposeCode": "Transfer",
+    "remittanceInformationUnstructured": "Description visible to debtor and creditor", // Payment description
+    "remittanceInformationStructuredArray": [
+      { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
+      { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456780" }
+    ],
     "bankTransactionCode": "PMNT-RCVD-ESDD",
+    "terminalId": "<contract id>",
+    "cardAcceptorId": "<contractor id>",
+    "merchantCategoryCode": "1234",
+    "
   }
 }
 ```
