@@ -26,6 +26,9 @@
 ## (4354 balanceType)
 .. Bæta við lýsingu
 
+## (4688 transactionDetails)
+.. Bæta við lýsingu
+
 ## Account Reference*
 The Account Reference 
 
