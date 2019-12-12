@@ -17,6 +17,15 @@
 | requestedExecutionDate	     | ISODate |
 | requestedExecutionTime	     | ISODateTime |	
 
+## (4862 balance) 
+.. Bæta við lýsingu
+
+## (4493 accountDetails)
+.. Bæta við lýsingu
+
+## (4354 balanceType)
+.. Bæta við lýsingu
+
 ## Account Reference*
 The Account Reference 
 
