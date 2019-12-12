@@ -52,16 +52,18 @@ GET /v1/accounts/{account-id} {query-parameters}
     {
       "resourceId": "3dc3d5b3-7023-4848-9853-f5400a64e80f",
       "iban": "FR7612345987650123456789014",
-      "currency": "XXX",
+      "currency": "ISK",
       "product": "Multicurrency Account",
       "cashAccountType": "CACC",
       "name": "Aggregation Account",
+      "status": "enabled",
+      "creditLimit": { "currency": "ISK", "amount": "15000" },
       "balances": [
         {
-          "balanceType": "interimBooked",
+          "balanceType": "authorised",
           "balanceAmount": { "currency": "EUR", "amount": "14355.78" }
         },{
-          "balanceType": "nonInvoiced",
+          "balanceType": "openingBooked",
           "balanceAmount": { "currency": "EUR", "amount": "4175.86" }
         }
       ],
