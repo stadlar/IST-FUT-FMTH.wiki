@@ -13,7 +13,6 @@
     * [[Periodic Payments|Payment-Product-periodic-payments]]
   * [[Request Header|Payment-Request-Header]]
   * [[Response Header|Payment-Response-Header]]
-  * [[Examples|Domestic-Payment-Definitions-Examples]]
 * [[Confirmation of funds|Confirmation-of-funds-Definitions]]
   * [[Methods|Confirmation-Methods]]
     * [[Confirmation of Funds Consent|Confirmation-of-Funds-Consent-Request]]
@@ -21,8 +20,6 @@
     * [[Get Consent Request|Get-Consent-Request]]
     * [[Revoke a Confirmation of Funds Consent|Revoke-a-Confirmation-of-Funds-Consent]]
 * [[Account Overview Definitions|Account-Overview-Definitions]]
-  * [[Requirements|Payment-Requirements]]
-  * [[Initiation Flows|Account-Initiation-Flows]]
   * [[Responses|Account-Responses]]
   * [[Methods|Account-Methods]]
     * [[Consent Request (single)|Account-Definitions-Consent-Request-on-Dedicated-Accounts]]
@@ -41,7 +38,6 @@
     * Read Card Account Balance
     * Read Card Account Transaction List
   * [[Account Header|Account-Request-Header]]
-  * [[Examples|Account-Examples]]
 * [[Responses|Responses]]
 * [[Scenarios|Scenarios]]
 * [[Changes to the data model|Data-Model]]
