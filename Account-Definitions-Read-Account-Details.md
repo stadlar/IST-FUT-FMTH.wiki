@@ -51,7 +51,7 @@ GET /v1/accounts/{account-id} {query-parameters}
   "account":
     {
       "resourceId": "3dc3d5b3-7023-4848-9853-f5400a64e80f",
-      "iban": "FR7612345987650123456789014",
+      "iban": "IS7612345987650123456789014",
       "currency": "ISK",
       "product": "Current Account",
       "cashAccountType": "CACC",
