@@ -1,9 +1,9 @@
 ## Payment Product
 ```
 Possible values for Icelandic Domestic products are:
-* Credit Transfer (Account -> Account)
-* Claim Payment (Account -> Claim)
-* Credit Card Deposit (Account -> Credit card)
+* Icelandic Domestic Credit Transfer (Account -> Account)
+* Icelandic Domestic Claim Payment (Account -> Claim)
+* Icelandic Domestic Credit Card Deposit (Account -> Credit card)
 ```
 
 ### Credit Transfer
