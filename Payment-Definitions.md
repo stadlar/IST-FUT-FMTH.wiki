@@ -15,7 +15,7 @@ Only JSON is supported
 | creditorAddress                        | Address             | n.a.          | n.a.          | n.a.          |  |
 | ultimateCreditor                       | Max70Text           | Optional      | Optional      | Optional      |  |
 | purposeCode                            | Purpose Code        | Optional      | n.a.          | n.a.          |  |
-| remittanceInformation<br>UnstructuredArray | Array of Max140Text | Optional      | Optional      | Optional      |  |
+| remittanceInformation<br>StructuredArray | Array of Remittance | Optional      | Optional      | Optional      |  |
 | remittanceInformation<br>UnStructured      | Max140Text          | Optional      | n.a.          | Optional      |  |
 | requested<br>ExecutionDate                 | ISODate             | Optional      | Optional      | Optional      |  |
 | requested<br>ExecutionTime                 | ISODateTime         | n.a.          | n.a.          | n.a.          |  |
