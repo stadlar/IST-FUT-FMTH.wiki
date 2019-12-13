@@ -50,26 +50,50 @@ GET /v1/accounts {query-parameters}
 {"accounts":
   [
     {
-      "resourceId": "3dc3d5b3-7023-4848-9853-f5400a64e80f", 
-      "iban": "DE2310010010123456788", 
-      "currency": "EUR",
-      "product": "Girokonto",
+      "resourceId": "3dc3d5b3-7023-4848-9853-f5400a64e80f",
+      "iban": "IS7612345987650123456789014",
+      "currency": "ISK",
+      "product": "Current Account",
       "cashAccountType": "CACC",
-      "name": "Main Account",
+      "name": "Aggregation Account",
+      "status": "enabled",
+      "creditLimit": { "currency": "ISK", "amount": "15000" },
+      "balances": [
+        {
+          "balanceType": "authorised",
+          "balanceAmount": { "currency": "ISK", "amount": "14355" }
+        },{
+          "balanceType": "openingBooked",
+          "balanceAmount": { "currency": "ISK", "amount": "4175" }
+        }
+      ],
       "_links": {
         "balances": {"href": "/v1/accounts/3dc3d5b3-7023-4848-9853-f5400a64e80f/balances"},
-        "transactions": {"href": "/v1/accounts/3dc3d5b3-7023-4848-9853-f5400a64e80f/transactions"}}
+        "transactions": {"href": "/v1/accounts/3dc3d5b3-7023-4848-9853-f5400a64e80f/transactions"}
+      }
     },
     {
-      "resourceId": "3dc3d5b3-7023-4848-9853-f5400a64e81g",
-      "iban": "DE2310010010123456788",
-      "currency": "USD",
-      "product": "Fremdwährungskonto",
+      "resourceId": "3ec3d5b3-7023-4848-9853-f5400a64e80f",
+      "iban": "IS3412345987650123456789014",
+      "currency": "ISK",
+      "product": "Current Account",
       "cashAccountType": "CACC",
-      "name": "US Dollar Account",
+      "name": "Aggregation Account",
+      "status": "enabled",
+      "creditLimit": { "currency": "ISK", "amount": "15000" },
+      "balances": [
+        {
+          "balanceType": "authorised",
+          "balanceAmount": { "currency": "ISK", "amount": "14355" }
+        },{
+          "balanceType": "openingBooked",
+          "balanceAmount": { "currency": "ISK", "amount": "4175" }
+        }
+      ],
       "_links": {
-        "balances": {"href": "/v1/accounts/3dc3d5b3-7023-4848-9853-f5400a64e81g/balances"},
-        "transactions": {"href": "/v1/accounts/3dc3d5b3-7023-4848-9853-f5400a64e81g/transactions"} }
+        "balances": {"href": "/v1/accounts/3dc3d5b3-7023-4848-9853-f5400a64e80f/balances"},
+        "transactions": {"href": "/v1/accounts/3dc3d5b3-7023-4848-9853-f5400a64e80f/transactions"}
       }
+    }
 ]}
 ```
