@@ -58,14 +58,15 @@ Content-Type: application/json
   "transactionsDetails":
   {
     "transactionId": "1234567",
-    "creditorName": "John Miles",
-    "creditorAccount": {"iban": "DE67100100101306118605"},
-    "mandateId": "Mandate-2018-04-20-1234",
-    "transactionAmount": {"currency": "EUR", "amount": "-256.67"},
+    "creditorId": "1234567890",
+    "creditorName": "Jón Jónsson",
+    "creditorAccount": {"iban": "IS67100100101306118605"},
+    "mandateId": "Mandate-2019-12-20-1234",
+    "transactionAmount": {"currency": "IS", "amount": "-256"},
     "bookingDate": "2017-10-25",
     "valueDate": "2017-10-26",
     "purposeCode": "Transfer",
-    "remittanceInformationUnstructured": "Description visible to debtor and creditor", // Payment description
+    "remittanceInformationUnstructured": "Description visible to debtor and creditor", 
     "remittanceInformationStructuredArray": [
       { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
       { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456780" }
