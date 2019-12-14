@@ -18,43 +18,15 @@
 | requestedExecutionTime	     | ISODateTime |	
 
 ## balance 
-```
-    balance:
-      description: |
-        A single balance element
-      type:
-        object
-      required:
-        - balanceAmount
-        - balanceType
-      properties:
-        balanceAmount:
-          $ref: "#/components/schemas/amount"
-        balanceType:
-          $ref: "#/components/schemas/balanceType"
-        creditLimitIncluded:
-          description: |
-            A flag indicating if the credit limit of the corresponding account 
-            is included in the calculation of the balance, where applicable.
-          type: boolean
-          example: false
-        lastChangeDateTime:
-          description: |
-            This data element might be used to indicate e.g. with the expected or booked balance that no action is known 
-            on the account, which is not yet booked.
-          type: string
-          format: date-time
-        referenceDate:
-          description: Reference date of the balance
-          type: string
-          format: date
-        lastCommittedTransaction:
-          description: |
-            "entryReference" of the last commited transaction to support the TPP in identifying whether all 
-            PSU transactions are already known.
-          type: string
-          maxLength: 35
-```
+| Element  | Description |
+| ------------- |-------------|
+| balanceAmount | Amount of the balance with currency |
+| balanceType   | See bottom of page for Icelandic def |
+| creditLimitIncluded | Is credit limit included in the balance amount |
+| lastChangeDateTime  | Not used in Iceland |
+| referenceDate | Reference date of the balance |
+| lastCommittedTransaction | Not used in Iceland |
+
 
 
 ## accountDetails
