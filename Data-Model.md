@@ -27,9 +27,7 @@
 | referenceDate | Reference date of the balance |
 | lastCommittedTransaction | Not used in Iceland |
 
-
-
-## accountDetails
+## accountDetails aka. Account Reference
 | Element  | Description |
 | ------------- |-------------|
 | iban {or}     | iban number of the account |
@@ -61,43 +59,9 @@
 | remittanceInformationStructuredArray | Structured messages for the transaction |
 | additionalInformation | Not used |
 | purposeCode | Text key for the transaction|
-|
-```
-        purposeCode:
-          $ref: "#/components/schemas/purposeCode"
-        bankTransactionCode:
-          $ref: "#/components/schemas/bankTransactionCode"
-        proprietaryBankTransactionCode:
-          $ref: "#/components/schemas/proprietaryBankTransactionCode"
-        _links:
-          $ref: "#/components/schemas/_linksTransactionDetails"
-```
-
-## Account Reference*
-```
-    accountReference:
-      description: | 
-        Reference to an account by either
-          * IBAN, of a payment accounts, or
-          * BBAN, for payment accounts if there is no IBAN, or 
-          * the Primary Account Number (PAN) of a card, can be tokenised by the ASPSP due to PCI DSS requirements, or
-          * the Primary Account Number (PAN) of a card in a masked form, or
-          * an alias to access a payment account via a registered mobile phone number (MSISDN).
-      type: object
-      properties:
-        iban: 
-          $ref: "#/components/schemas/iban"
-        bban: 
-          $ref: "#/components/schemas/bban"
-        pan: 
-          $ref: "#/components/schemas/pan"
-        maskedPan: 
-          $ref: "#/components/schemas/maskedPan"
-        msisdn: 
-          $ref: "#/components/schemas/msisdn"
-        currency:
-          $ref: "#/components/schemas/currencyCode"
-``` 
+| bankTransactionCode | Not used |
+| proprietaryBankTransactionCode | Not used |
+| _links | Transaction details |
 
 | Attribute                | Type           | Condition    | Description                                                                                         |
 |--------------------------|----------------|--------------|-----------------------------------------------------------------------------------------------------|
