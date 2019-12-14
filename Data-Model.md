@@ -41,77 +41,28 @@
 ## transactionDetails
 | Element  | Description |
 | ------------- |-------------|
+| transactionId     | unique identifier used in the GET Transcation Detail Request |
+| entryReference    | The same identification as for example used within camt.05x messages. |
+| endToEndId        | Unique end to end identity |
+| mandateId         | Identification of Mandates, e.g. a SEPA Mandate ID. |
+| checkId           | Identification of a Cheque. |
+| creditorId        | Identification of Creditors, e.g. a SEPA Creditor ID. |
+| bookingDate       | Transaction booking date |
+| valueDate         | The Date at which assets become available to the account owner in case of a credit |
+| transactionAmount | The amount of the transaction |
+| currencyExchange  | Currency exchange |
+| creditorName      | Name of the creditor, can be written in the form of SSN:Name |
+| creditorAccount   | Creditor account, the visibility depends on the deposit/withdrawal and the owners of each account |
+| ultimateCreditor  | Ultimate creditor |
+| debtorName        | Name of the debtor, can be written in the form of SSN:Name |
+| debtorAccount     | Debtor account, the visibility depends on the deposit/withdrawal and the owners of each account |
+| ultimateDebtor    | Ultimate debtor |
+| remittanceInformationUnstructured | Transaction description |
+| remittanceInformationStructuredArray | Structured messages for the transaction |
+| additionalInformation | Not used |
+| purposeCode | Text key for the transaction|
+|
 ```
-    transactionDetails:
-      description: Transaction details
-      type: object
-      required:
-        - transactionAmount
-      properties:
-        transactionId:
-          description: |
-            the Transaction Id can be used as access-ID in the API, where more details on an transaction is offered. 
-            If this data attribute is provided this shows that the AIS can get access on more details about this 
-            transaction using the GET Transaction Details Request 
-          type: string
-        entryReference:
-          description: |
-            Is the identification of the transaction as used e.g. for reference for deltafunction on application level. 
-            The same identification as for example used within camt.05x messages.
-          type: string
-          maxLength: 35
-        endToEndId:
-          description: Unique end to end identity.
-          type: string
-          maxLength: 35
-        mandateId:
-          description: Identification of Mandates, e.g. a SEPA Mandate ID.
-          type: string
-          maxLength: 35
-        checkId:
-          description: Identification of a Cheque.
-          type: string
-          maxLength: 35
-        creditorId:
-          description: Identification of Creditors, e.g. a SEPA Creditor ID.
-          type: string
-          maxLength: 35
-        bookingDate:
-          $ref: "#/components/schemas/bookingDate"
-        valueDate:
-          description: The Date at which assets become available to the account owner in case of a credit.
-          type: string
-          format: date
-        transactionAmount:
-          $ref: "#/components/schemas/amount"
-        currencyExchange:
-          $ref: "#/components/schemas/reportExchangeRateList"
-        creditorName:
-          $ref: "#/components/schemas/creditorName"
-        creditorAccount:
-          $ref: "#/components/schemas/accountReference"
-        ultimateCreditor:
-          $ref: "#/components/schemas/ultimateCreditor"
-        debtorName:
-          $ref: "#/components/schemas/debtorName"
-        debtorAccount:
-          $ref: "#/components/schemas/accountReference"
-        ultimateDebtor:
-          $ref: "#/components/schemas/ultimateDebtor"
-        remittanceInformationUnstructured: 
-          $ref: "#/components/schemas/remittanceInformationUnstructured"
-        remittanceInformationStructured:
-          description: |
-            Reference as contained in the structured remittance reference structure (without the surrounding XML structure).
-            
-            Different from other places the content is containt in plain form not in form of a structered field.
-          type: string
-          maxLength: 140
-        additionalInformation:
-          description: |
-            Might be used by the ASPSP to transport additional transaction related information to the PSU.
-          type: string
-          maxLength: 512
         purposeCode:
           $ref: "#/components/schemas/purposeCode"
         bankTransactionCode:
