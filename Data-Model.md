@@ -30,88 +30,17 @@
 
 
 ## accountDetails
-```
-    accountDetails:
-      description: |
-        The ASPSP shall give at least one of the account reference identifiers:
-          - iban
-          - bban
-          - pan
-          - maskedPan
-          - msisdn
-        If the account is a multicurrency account currency code in "currency" is set to "XXX".
-      type: object
-      required:
-        - currency
-      properties:
-        resourceId:
-          description: This shall be filled, if addressable resource are created by the ASPSP on the /accounts or /card-accounts endpoint.
-          type: string
-        iban:
-          $ref: "#/components/schemas/iban"
-        bban:
-          $ref: "#/components/schemas/bban"
-        msisdn:
-          $ref: "#/components/schemas/msisdn"
-        currency:
-          $ref: "#/components/schemas/currencyCode"
-        name:
-          description: Name of the account given by the bank or the PSU in online-banking.
-          type: string
-          maxLength: 35
-        product:
-          description: Product name of the bank for this account, proprietary definition.
-          type: string
-          maxLength: 35
-        cashAccountType:
-          $ref: "#/components/schemas/cashAccountType"
-        status:
-          $ref: "#/components/schemas/accountStatus"
-        bic:
-          $ref: "#/components/schemas/bicfi"
-        linkedAccounts:
-          description: Case of a set of pending card transactions, the APSP will provide the relevant cash account the card is set up on.
-          type: string
-          maxLength: 70
-        usage:
-          description: |
-            Specifies the usage of the account
-              * PRIV: private personal account
-              * ORGA: professional account
-          type: string
-          maxLength: 4
-          enum:
-            - "PRIV"
-            - "ORGA"
-        details:
-          description: |
-            Specifications that might be provided by the ASPSP
-              - characteristics of the account
-              - characteristics of the relevant card
-          type: string
-          maxLength: 140
-        balances:
-          $ref: "#/components/schemas/balanceList"
-        _links:
-          $ref: "#/components/schemas/_linksAccountDetails"
-```
-
-## balanceType
-```
-    balanceType:
-      type: string
-      enum:
-          - "closingBooked"
-          - "expected"
-          - "authorised"
-          - "openingBooked"
-          - "interimAvailable"
-          - "interimBooked"
-          - "forwardAvailable"
-          - "nonInvoiced"
-```
+| Element  | Description |
+| ------------- |-------------|
+| iban {or}     | iban number of the account |
+| bban {or}     | the claim key only used in creditor |
+| pan {or}      | id of the credit card only used in creditor |
+| maskedPan     | masked pan of the credit card only used in creditor |
+| currency      | currency of the card |
 
 ## transactionDetails
+| Element  | Description |
+| ------------- |-------------|
 ```
     transactionDetails:
       description: Transaction details
