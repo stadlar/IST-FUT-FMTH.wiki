@@ -17,7 +17,7 @@ Possible values for Icelandic Domestic products are:
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
 * **remittanceInformationUnstructured** (Max140Text): **optional**
-* **remittanceInformationUnstructuredArray** (Array of Max140Text): **optional**
+* **remittanceInformationStructuredArray** (Array of Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **n/a**
 
@@ -50,7 +50,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 * **creditorId** (Max35Text): **optional**
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
-* **remittanceInformationUnstructuredArray** (Array of Max140Text): **optional**
+* **remittanceInformationStructuredArray** (Array of Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **mandatory**
 
@@ -82,7 +82,7 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
 * **creditorId** (Max35Text): **optional**
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
-* **remittanceInformationUnstructuredArray** (Array of Max140Text): **optional**
+* **remittanceInformationStructuredArray** (Array of Max140Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **n/a**
 
