@@ -2,7 +2,7 @@
 
 ## Credit Transfer Initiation
 
-![](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/CreditTransferUseCaseRealizationDiagram.png)
+![Interceptors Diagram](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/CreditTransferUseCaseRealizationDiagram.png)
 
 ### Direct on behalf (1)
 ![](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/DirectOnBehalfScenario1/DirectOnBehalfScenario1CoreSequenceDiagram.png)
