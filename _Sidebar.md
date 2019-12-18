@@ -29,14 +29,14 @@
     * [[Delete Consent|Account-Definitions-Delete an Account Information-Consent-Object]]
     * [[Get Accounts|Account-Definitions-Read-Account-List]]
     * [[Get Account|Account-Definitions-Read-Account-Details]]
-    * [[Read Balance|Account-Definitions-Read-Balance]]
-    * [[Read Transactions|Account-Definitions-Read-Transaction-List]]
-    * [[Read Transaction|Account-Definitions-Read-Transaction-Details]]
+    * [[Get Balance|Account-Definitions-Read-Balance]]
+    * [[Get Transactions|Account-Definitions-Read-Transaction-List]]
+    * [[Get Transaction|Account-Definitions-Read-Transaction-Details]]
     * *Phase 3*
-    * Read Card Account List
-    * Read Card Account Details
-    * Read Card Account Balance
-    * Read Card Account Transaction List
+    * Get Card Account List
+    * Get Card Account Details
+    * Get Card Account Balance
+    * Get Card Account Transaction List
   * [[Account Header|Account-Request-Header]]
 * [[Responses|Responses]]
 * [[Scenarios|Scenarios]]
