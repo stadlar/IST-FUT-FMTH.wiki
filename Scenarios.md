@@ -2,13 +2,13 @@
 
 ## Credit Transfer Initiation
 
-[CreditTransferUseCaseRealizationDiagram](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/CreditTransferUseCaseRealizationDiagram.png)
+[Credit Transfer Use Case Realization Diagram](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/CreditTransferUseCaseRealizationDiagram.png)
 
 ### Direct on behalf (1)
-[DirectOnBehalfScenario1CoreSequenceDiagram](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/DirectOnBehalfScenario1/DirectOnBehalfScenario1CoreSequenceDiagram.png)
+[Direct On Behalf Scenario1 Core Sequence Diagram](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/DirectOnBehalfScenario1/DirectOnBehalfScenario1CoreSequenceDiagram.png)
 
 ### Direct on behalf (2)
-[DirectOnBehalfScenario2CoreSequenceDiagram](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/DirectOnBehalfscenario2/DirectOnBehalfScenario2CoreSequenceDiagram.png)
+[Direct On Behalf Scenario2 Core Sequence Diagram](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/DirectOnBehalfscenario2/DirectOnBehalfScenario2CoreSequenceDiagram.png)
 
 ### Direct on behalf (3)
 [DirectOnBehalfScenario3CoreSequenceDiagram](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/CreditTransferInitiation/DirectOnBehalfScenario3/DirectOnBehalfScenario3CoreSequenceDiagram.png)
