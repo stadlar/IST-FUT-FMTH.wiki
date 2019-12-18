@@ -1,5 +1,3 @@
-## B2C Cash Management (Not included in this version)
-
 [Images can be found at this location](https://github.com/stadlar/IST-FUT-FMTH/tree/master/Images/CreditTransferInitiation)
 
 * Credit Transfer Initiation
@@ -17,5 +15,3 @@
 * Relay on behalf (4)
 * Relay (1)
 * Relay (2)
-* Direct Debit (Not included in this version)
-* FIToFI Credit Transfer (Not included in this version)
