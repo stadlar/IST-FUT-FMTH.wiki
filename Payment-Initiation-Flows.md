@@ -5,14 +5,14 @@ ASPSP. The most complex flow is the flow for the Embedded SCA Approach, which fu
 differs on whether there are various authentication methods available for the PSU. In the
 following, the different API flows are provided as an overview of these different scenarios.
 
+[Images can be found at this location](https://github.com/stadlar/IST-FUT-FMTH/tree/master/Images/Flows)
+
 ## 1. Redirect SCA Approach: Explicit Start of the Authorisation Process
 
 If the ASPSP supports the Redirect SCA Approach, the message flow within the payment
 initiation service is simple. The Payment Initiation Request is followed by an explicit request
 of the TPP to start the authorization. This is followed by a redirection to the ASPSP SCA
 authorization site. A status request might be requested by the TPP after the session is redirected to the TPP’s system.
-
-[01-Redirect-SCA-Approach-Explicit-Start-of-the-Authorisation-Process](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/Flows/01-Redirect-SCA-Approach-Explicit-Start-of-the-Authorisation-Process.PNG)
 
 ## 2. Redirect SCA Approach: Implicit Start of the Authorisation Process
 
@@ -24,16 +24,12 @@ redirection of the PSU browser session happens directly after the Payment Initia
 Response. In addition, an SCA status request can be sent by the TPP to follow the SCA
 process (not shown in the diagram).
 
-[02-Redirect-SCA-Approach-Implicit-Start-of-the-Authorisation-Process](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/Flows/02-Redirect-SCA-Approach-Implicit-Start-of-the-Authorisation-Process.PNG)
-
 ## 3. OAuth2 SCA Approach: Implicit Start of the Authorisation Process
 
 If the ASPSP supports the OAuth2 SCA Approach, the flow is very similar to the Redirect
 SCA Approach with the implicit start of the Authorisation Process. Instead of redirecting the PSU
 directly to an authentication server, the OAuth2 protocol is used for the transaction
 authorization process.
-
-[03-OAuth2-SCA-Approach-Implicit-Start-of-the-Authorisation-Process](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/Flows/03-OAuth2-SCA-Approach-Implicit-Start-of-the-Authorisation-Process.PNG)
 
 ## 4. Decoupled SCA Approach: Implicit Start of the Authorisation Process
 
@@ -43,8 +39,6 @@ via a dedicated mobile app, or any other application or device which is independ
 online banking frontend. The ASPSP is asking the TPP to inform the PSU about this
 authentication by sending a corresponding PSU Message like "Please use your xxx App to
 authorize the payment". 
-
-[04-Decoupled-SCA-Approach-Implicit-Start-of-the-Authorisation-Process](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/Flows/04-Decoupled-SCA-Approach-Implicit-Start-of-the-Authorisation-Process.PNG)
 
 ## 5. Embedded SCA Approach without SCA method
 
@@ -57,15 +51,11 @@ PISP to provide the PSU Identification and e.g. a password or an OTP. The later 
 flows then will show scenarios, where complexities like SCA processing and choosing an
 SCA method will be added. 
 
-[05-Embedded-SCA-Approach-without-SCA-method](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/Flows/05-Embedded-SCA-Approach-without-SCA-method.PNG)
-
 ## 6. Embedded SCA Approach with only one SCA method available
 
 In the case where only one SCA method is available, the "Authorise Transaction Request" is
 added to the flow, where the TPP is transmitting the authentication data of the customer, e.g.
 an OTP with included dynamic linking to the transaction details.
-
-[06-Embedded-SCA-Approach-with-only-one-SCA-method-available](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/Flows/06-Embedded-SCA-Approach-with-only-one-SCA-method-available.PNG)
 
 ## 7. Embedded SCA Approach with Selection of an SCA method
 
@@ -75,8 +65,6 @@ available methods to the PISP. The PISP might filter them if not all authenticat
 can be technically supported. The available methods then are presented to the PSU for
 choice.
 
-[07-Embedded-SCA-Approach-with-Selection-of-an-SCA-method](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/Flows/07-Embedded-SCA-Approach-with-Selection-of-an-SCA-method.PNG)
-
 # Combination of Flows due to mixed SCA Approaches
 
 ## 8. Multilevel SCA Approach: Example of the Redirect SCA Approach
@@ -85,5 +73,3 @@ The multilevel SCA Approach supports the authorization of payment by several use
 in a 4 eyes principle authorization. Multilevel SCA is always handled with the Explicit start of
 the several Authorisation Mechanisms. In the following the flow for a 4 eyes principle
 authorization is shown, where both SCA are performed by a redirect. 
-
-[08-Multilevel-SCA-Approach-Example-for-the-Redirect-SCA-Approach](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/master/Images/Flows/08-Multilevel-SCA-Approach-Example-for-the-Redirect-SCA-Approach.PNG)
