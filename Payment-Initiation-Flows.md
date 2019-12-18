@@ -12,7 +12,7 @@ initiation service is simple. The Payment Initiation Request is followed by an e
 of the TPP to start the authorization. This is followed by a redirection to the ASPSP SCA
 authorization site. A status request might be requested by the TPP after the session is redirected to the TPP’s system.
 
-![](https://github.com/stadlar/IST-FUT-FMTH/blob/master/Images/Flows/01-Redirect-SCA-Approach-Explicit-Start-of-the-Authorisation-Process.PNG)
+![](https://raw.githubusercontent.com/stadlar/IST-FUT-FMTH/blob/master/Images/Flows/01-Redirect-SCA-Approach-Explicit-Start-of-the-Authorisation-Process.PNG)
 
 ## 2. Redirect SCA Approach: Implicit Start of the Authorisation Process
 
