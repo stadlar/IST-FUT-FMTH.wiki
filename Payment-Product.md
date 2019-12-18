@@ -2,8 +2,11 @@
 ```
 Possible values for Icelandic Domestic products are:
 * Icelandic Domestic Credit Transfer (Account -> Account)
+  * In url use /credit-transfer/
 * Icelandic Domestic Claim Payment (Account -> Claim)
+  * In url use /claim-payment/
 * Icelandic Domestic Credit Card Deposit (Account -> Credit card)
+  * In url use /credit-card-deposit/
 ```
 
 ### Credit Transfer
@@ -24,7 +27,7 @@ Possible values for Icelandic Domestic products are:
 
 #### Example
 ```
-Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
+Url: /v1/{payment-service}/credit-transfer
 
 {
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
@@ -56,7 +59,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-transfer
 
 #### Example
 ```
-Url: /v1/{payment-service}/icelandic-domestic-claim-payment
+Url: /v1/{payment-service}/claim-payment
 
 {
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
@@ -88,7 +91,7 @@ Url: /v1/{payment-service}/icelandic-domestic-claim-payment
 
 #### Example 1
 ```
-Url: /v1/{payment-service}/icelandic-domestic-credit-card-deposit
+Url: /v1/{payment-service}/credit-card-deposit
 
 {
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
@@ -107,7 +110,7 @@ Url: /v1/{payment-service}/icelandic-domestic-credit-card-deposit
 
 #### Example 2
 ```
-Url: /v1/{payment-service}/icelandic-domestic-credit-card-deposit
+Url: /v1/{payment-service}/credit-card-deposit
 
 {
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
