@@ -11,6 +11,7 @@ Possible values are:
   * **Existing**: Transactions are added to existing batch
 
 ### Icelandic Domestic Credit Transfer
+* **endToEndIdentification** (Max35Text): **optional**
 * **paymentInformationId** (Max35Text): **optional**
 * **batchBookingPreferred** (Boolean): **optional**
 * **requestedExecutionDate** (ISODate): **optional**
@@ -38,6 +39,7 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-transfer
 ```
 
 ### Icelandic Domestic Claim Payment (Account -> Claim)
+* **endToEndIdentification** (Max35Text): **optional**
 * **paymentInformationId** (Max35Text): **optional**
 * **batchBookingPreferred** (Boolean): **optional**
 * **requestedExecutionDate** (ISODate): **optional**
@@ -64,6 +66,7 @@ Url: /v1/bulk-payments/icelandic-domestic-claim-payment
 ```
 
 ### Icelandic Domestic Credit Card Deposit (Account -> Credit card)
+* **endToEndIdentification** (Max35Text): **optional**
 * **paymentInformationId** (Max35Text): **optional**
 * **batchBookingPreferred** (Boolean): **optional**
 * **requestedExecutionDate** (ISODate): **optional**
