@@ -27,7 +27,7 @@
 ### Response Code
 The HTTP response code equals 200.
 
-#### Example
+#### Example - Single Payment
 ```
 *Request*
 GET /v1/{payment-service}/{payment-product}/{paymentId}
@@ -41,10 +41,69 @@ X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
 Date: Sun, 06 Aug 2017 15:04:08 GMT
 Content-Type: application/json
 {
-    "instructedAmount": {"currency": "EUR", "amount": "123.50"},
-    "debtorAccount": {"iban": "DE40100100103307118608"},
-    "creditorName": "Merchant123",
-    "creditorAccount": {"iban": "DE02100100109307118603"},
-    "remittanceInformationUnstructured": "Ref Number Merchant"
+    "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
+    "instructedAmount": {"currency": "ISK", "amount": "555"},
+    "debtorAccount": {"iban": "IS40100100103307118608"},
+    "creditorAccount": {"iban": "IS02100100109307118603"},
+    "purposeCode": "Transfer",
+    "remittanceInformationUnstructured": "Description visible to debtor and creditor", // Payment description
+    "remittanceInformationStructuredArray": [
+      { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
+      { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456780" } 
+    ]
+}
+```
+
+#### Example - Bulk Payments
+```
+*Request*
+GET /v1/{payment-service}/{payment-product}/{paymentId}
+Accept: application/json
+X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
+Date: Sun, 06 Aug 2017 15:04:07 GMT
+
+*Response*
+HTTP/1.x 200 Ok
+X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
+Date: Sun, 06 Aug 2017 15:04:08 GMT
+Content-Type: application/json
+{
+    "paymentInformationId": "278f475b-cfd2-4247-b330-cabfb10f2721",
+    "batchBookingPreferred": true,
+    "requestedExecutionDate": "2020-08-01",
+    "payments": [
+      {
+        "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
+        "instructedAmount": {"currency": "ISK", "amount": "555"},
+        "creditorAccount": {"iban": "IS02100100109307118603"},
+        "debtorAccount": {"iban": "IS40100100103307118608"},
+        "remittanceInformationUnstructured": "Ref Number Merchant"
+      }
+    ]
+}
+```
+
+#### Example - Periodic Payments
+```
+*Request*
+GET /v1/{payment-service}/{payment-product}/{paymentId}
+Accept: application/json
+X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
+Date: Sun, 06 Aug 2017 15:04:07 GMT
+
+*Response*
+HTTP/1.x 200 Ok
+X-Request-ID: 99391c7e-ad88-49ec-a2ad-99ddcb1f7721
+Date: Sun, 06 Aug 2017 15:04:08 GMT
+Content-Type: application/json
+{
+    "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
+    "instructedAmount": {"currency": "ISK", "amount": "555"},
+    "debtorAccount": {"iban": "IS40100100103307118608"},
+    "creditorAccount": {"bban": "02100100109307118603"},
+    "startDate": "2020-03-01",
+    "executionRule": "preceding",
+    "frequency": "monthly",
+    "dayOfExecution": "01"
 }
 ```
