@@ -27,6 +27,7 @@ Possible values for Icelandic Domestic products are:
 
 #### Example
 ```
+Description: Transfer 555 ISK from IBAN IS40100100103307118608 to IBAN IS02100100109307118603
 Url: /v1/{payment-service}/credit-transfer
 
 {
@@ -35,7 +36,7 @@ Url: /v1/{payment-service}/credit-transfer
     "debtorAccount": {"iban": "IS40100100103307118608"},
     "creditorAccount": {"iban": "IS02100100109307118603"},
     "purposeCode": "Transfer",
-    "remittanceInformationUnstructured": "Description visible to debtor and creditor", // Payment description
+    "remittanceInformationUnstructured": "Description visible to debtor and creditor", 
     "remittanceInformationStructuredArray": [
       { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
       { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456780" } 
@@ -59,6 +60,7 @@ Url: /v1/{payment-service}/credit-transfer
 
 #### Example
 ```
+Description: Claim 02100100109307118603+20191201 from using funds from IBAN IS40100100103307118608. Because "Partial payment" is allowed, the instructed amount does not need to be the same as the claim amount. 
 Url: /v1/{payment-service}/claim-payment
 
 {
@@ -91,6 +93,7 @@ Url: /v1/{payment-service}/claim-payment
 
 #### Example 1
 ```
+Description: Deposti 555 ISK to credit card by using masked card number and 'Kennitala'
 Url: /v1/{payment-service}/credit-card-deposit
 
 {
@@ -110,6 +113,7 @@ Url: /v1/{payment-service}/credit-card-deposit
 
 #### Example 2
 ```
+Description: Deposti 555 ISK to credit card by using PanId
 Url: /v1/{payment-service}/credit-card-deposit
 
 {
