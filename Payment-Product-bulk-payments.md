@@ -6,9 +6,11 @@ Possible values are:
 * Icelandic Domestic Card Top-up (Account -> Credit card)
 ```
 ### Attributes/Rules
-* **paymentInformationId**: 
-  * **New**: batch is created
-  * **Existing**: Transactions are added to existing batch
+* **paymentInformationId**:
+  * Description: Define custom batch id, used to join two or more batches.
+  * Values:
+    * **New**: batch is created
+    * **Existing**: Transactions are added to an existing batch
 
 ### Icelandic Domestic Credit Transfer
 * **endToEndIdentification** (Max35Text): **optional**
