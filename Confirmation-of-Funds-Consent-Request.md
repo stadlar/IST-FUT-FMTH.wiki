@@ -8,6 +8,15 @@
 ### Request Header
 ...
 
+### Request Body
+| Attribute                 | Type                              | Condition    | Description |
+|-----------------|-------------------|--------------|---------------------------------------|
+| account         | Account Reference | Mandatory    | Account, where the confirmation of funds service is aimed to be submitted to.|
+| cardNumber      | Max35Text | Optional    | Card Number of the card issued by the PIISP. Should be delivered if available.|
+| cardExpiryDate  | ISODate   | Optional    | Expiry date of the card issued by the PIISP.|
+| cardInformation  | Max140Text  | Optional    | Additional explanation for the card product.|
+| registrationInformation  | Max140Text  | Optional    | Additional information about the registration process for the PSU, e.g. a reference to the TPP / PSU contract.|
+
 ## Response
 
 ### Response Header
