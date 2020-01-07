@@ -7,7 +7,7 @@
     * [[Get Payment|Payment-Definitions-Get-Payment]]
     * [[Cancellation|Payment-Definitions-Payment-Cancellation]]
     * [[Cancellation Authorisation|Payment-Definitions-Cancellation Authorisation Sub-Resources]]
-    * [[DRAFT Get Payment Info|Payment-Definitions-Get-Payment-Info]]
+    * [[Get Payment Id|Payment-Definitions-Get-Payment-Id]]
   * [[Payment Service|Payment-Service]]
   * [[Payment Product|Payment-Product]]
     * [[Bulk Payments|Payment-Product-bulk-payments]]
