@@ -103,7 +103,7 @@ Url:
 * **creditorId** (Max35Text): **optional**
 * **ultimateCreditor** (Max70Text): **optional**
 * **purposeCode** (Purpose Code): **optional**
-* **remittanceInformationStructuredArray** (Array of remittanceInformationStructured): **optional**
+* **remittanceInformationStructuredArray** (Array of Max70Text): **optional**
 * **requestedExecution** (Date ISODate): **optional**
 * **partialPayment** (Boolean): **n/a**
 
