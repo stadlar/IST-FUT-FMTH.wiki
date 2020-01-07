@@ -46,10 +46,13 @@ Content-Type: application/json
     "debtorAccount": {"iban": "IS40100100103307118608"},
     "creditorAccount": {"iban": "IS02100100109307118603"},
     "purposeCode": "Transfer",
-    "remittanceInformationUnstructured": "Description visible to debtor and creditor", // Payment description
-    "remittanceInformationStructuredArray": [
-      { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
-      { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456780" } 
+    "ultimateDebtor": "0101714569",                                     
+    "remittanceInformationStructured": { 
+      "referenceissuer": "RF67123456780",                               
+      "reference": "RF67123456780" }                                     
+    "remittanceInformationUnstructured": "Sýnilegt báðum aðilum",       
+    "remittanceInformationUnStructuredArray": [                         
+      { "Fyrir greiðanda" }                                             
     ]
 }
 ```
@@ -75,9 +78,17 @@ Content-Type: application/json
       {
         "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
         "instructedAmount": {"currency": "ISK", "amount": "555"},
-        "creditorAccount": {"iban": "IS02100100109307118603"},
         "debtorAccount": {"iban": "IS40100100103307118608"},
-        "remittanceInformationUnstructured": "Ref Number Merchant"
+        "creditorAccount": {"iban": "IS02100100109307118603"},
+        "purposeCode": "Transfer",
+        "ultimateDebtor": "0101714569",                                     
+        "remittanceInformationStructured": { 
+          "referenceissuer": "RF67123456780",                               
+          "reference": "RF67123456780" }                                     
+        "remittanceInformationUnstructured": "Sýnilegt báðum aðilum",       
+        "remittanceInformationUnStructuredArray": [                         
+          { "Fyrir greiðanda" }                                             
+        ]
       }
     ]
 }
@@ -100,7 +111,16 @@ Content-Type: application/json
     "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
     "instructedAmount": {"currency": "ISK", "amount": "555"},
     "debtorAccount": {"iban": "IS40100100103307118608"},
-    "creditorAccount": {"bban": "02100100109307118603"},
+    "creditorAccount": {"iban": "IS02100100109307118603"},
+    "purposeCode": "Transfer",
+    "ultimateDebtor": "0101714569",                                     
+    "remittanceInformationStructured": { 
+      "referenceissuer": "RF67123456780",                               
+      "reference": "RF67123456780" }                                     
+    "remittanceInformationUnstructured": "Sýnilegt báðum aðilum",       
+    "remittanceInformationUnStructuredArray": [                         
+      { "Fyrir greiðanda" }                                             
+    ],
     "startDate": "2020-03-01",
     "executionRule": "preceding",
     "frequency": "monthly",
