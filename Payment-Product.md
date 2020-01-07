@@ -39,7 +39,7 @@ Url: /v1/{payment-service}/credit-transfer
     "remittanceInformationUnstructured": "Description visible to debtor and creditor", 
     "remittanceInformationStructuredArray": [
       { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
-      { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456780" } 
+      { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456781" } 
     ]
 }
 ```
