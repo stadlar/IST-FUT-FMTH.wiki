@@ -146,11 +146,11 @@ Url: /v1/{payment-service}/credit-card-deposit
     "purposeCode": "Transfer",
     "ultimateDebtor": "0101714569",                                     
     "remittanceInformationStructured": { 
-      "referenceissuer": "RF67123456780",                               // Tilvísun
-      "reference": "RF67123456780" }                                    // Seðilnúmer 7 stafir 
-    "remittanceInformationUnstructured": "Sýnilegt báðum aðilum",       // Skýring greiðslu
+      "referenceissuer": "RF67123456780",                               
+      "reference": "RF67123456780" }                                     
+    "remittanceInformationUnstructured": "Sýnilegt báðum aðilum",       
     "remittanceInformationUnStructuredArray": [                         
-      { "Fyrir greiðanda" }                                             // Skýring greiðanda
+      { "Fyrir greiðanda" }                                             
     ]
 }
 ```
