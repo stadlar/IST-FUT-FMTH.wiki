@@ -1,4 +1,4 @@
-# Payment Definitions Get Payment Information
+# Payment Definitions Get Payment Id
 
 ## Request
 
