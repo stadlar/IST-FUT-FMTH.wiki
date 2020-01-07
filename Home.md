@@ -23,3 +23,20 @@ Approved changes:
 10. The attribute "remittanceInformationUnstructured" is used for payment description visible for both parties (is. Skýring greiðslu)
 11. The attribute "remittanceInformationUnStructuredArray contains payment definition (is. Skýring greiðanda)
 
+### Definition of elements
+The following elements are used to define the payment product. It is important to understand the meaning of each element to see how it fits in the big picture:
+* **endToEndIdentification** (Max35Text): This element is mandatory and provided by the API consumer to track requests. If API request is successful then paymentId is returned to be used to lookup payment instruction, cancel payment instruction. The is one important notice: Is payment has been performed then cancelling is impossible.
+* **debtorAccount** (Account Reference)	
+* **debtorId** (Max35Text)
+* **ultimateDebtor** (Max70Text)
+* **instructedAmount** (Amount)
+* **creditorAccount** (Account Reference)
+* **creditorId** (Max35Text)
+* **creditorName** (Max70Text)
+* **creditorAddress** (Address)	
+* **ultimateCreditor** (Max70Text)
+* **purposeCode** (Purpose Code)
+* **remittanceInformationUnStructured** (Max140Text)
+* **ExecutionDate** (ISODate)
+* **ExecutionTime** (ISODateTime)	
+* **partialPayment** (Boolean)	
