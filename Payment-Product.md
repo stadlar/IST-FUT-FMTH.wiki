@@ -36,11 +36,16 @@ Url: /v1/{payment-service}/credit-transfer
     "debtorAccount": {"iban": "IS40100100103307118608"},
     "creditorAccount": {"iban": "IS02100100109307118603"},
     "purposeCode": "Transfer",
-    "remittanceInformationUnstructured": "Description visible to debtor and creditor", 
-    "remittanceInformationStructuredArray": [
-      { "referencetype": "short", "referenceissuer": "", "reference": "RF67123456780" },
-      { "referencetype": "long", "referenceissuer": "", "reference": "RF67123456781" } 
+    "ultimateDebtor": "0101714569",                                     
+    "remittanceInformationStructured": { 
+      "referenceissuer": "RF67123456780",                               // Tilvísun
+      "reference": "RF67123456780" }                                    // Seðilnúmer 7 stafir 
+    "remittanceInformationUnstructured": "Sýnilegt báðum aðilum",       // Skýring greiðslu
+    "remittanceInformationUnStructuredArray": [                         
+      { "Fyrir greiðanda" },                                            // Skýring greiðanda
+      { "Fyrir greiðanda2 }                                             // Skýring greiðanda
     ]
+    // Vantar
 }
 ```
 
