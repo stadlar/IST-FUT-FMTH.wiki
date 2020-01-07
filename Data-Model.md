@@ -85,7 +85,7 @@
 | Code | Description |
 | ---- | ----------- |
 | short | Text is visible to both payment sender and payment receiver |
-| ref   | Text is visible to both payment sender and payment receiver and contains reference |
+| long  | Text is visible to both payment sender and payment receiver and contains reference |
 | desc  | Text is only visible to the sender and contains longer description |
 
 ## balanceType
