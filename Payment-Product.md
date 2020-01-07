@@ -10,7 +10,7 @@ Possible values for Icelandic Domestic products are:
 ```
 
 ### Credit Transfer
-* **endToEndIdentification** (Max35Text): **optional**
+* **endToEndIdentification** (Max35Text): **mandatory**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
 * **debtorId** (Max35Text): **optional**
 * **ultimateDebtor** (Max70Text): **optional**
@@ -49,7 +49,7 @@ Url: /v1/{payment-service}/credit-transfer
 ```
 
 ### Icelandic Domestic Claim Payment (Account -> Claim)
-* **endToEndIdentification** (Max35Text): **optional**
+* **endToEndIdentification** (Max35Text): **mandatory**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
 * **debtorId** (Max35Text): **optional**
 * **ultimateDebtor** (Max70Text): **optional**
@@ -64,7 +64,9 @@ Url: /v1/{payment-service}/credit-transfer
 
 #### Example
 ```
-Description: Claim 02100100109307118603+20191201 from using funds from IBAN IS40100100103307118608. Because "Partial payment" is allowed, the instructed amount does not need to be the same as the claim amount. 
+Description: Claim 02100100109307118603+20191201 from using funds 
+             from IBAN IS40100100103307118608. Because "Partial payment" is allowed, 
+             the instructed amount does not need to be the same as the claim amount. 
 Url: /v1/{payment-service}/claim-payment
 
 {
@@ -82,7 +84,7 @@ Url: /v1/{payment-service}/claim-payment
 ```
 
 ### Icelandic Domestic Credit Card Deposit (Account -> Credit card)
-* **endToEndIdentification** (Max35Text): **optional**
+* **endToEndIdentification** (Max35Text): **mandatory**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
 * **debtorId** (Max35Text): **optional**
 * **ultimateDebtor** (Max70Text): **optional**
