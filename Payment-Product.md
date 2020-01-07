@@ -42,8 +42,7 @@ Url: /v1/{payment-service}/credit-transfer
       "reference": "RF67123456780" }                                    // Seðilnúmer 7 stafir 
     "remittanceInformationUnstructured": "Sýnilegt báðum aðilum",       // Skýring greiðslu
     "remittanceInformationUnStructuredArray": [                         
-      { "Fyrir greiðanda" },                                            // Skýring greiðanda
-      { "Fyrir greiðanda2 }                                             // Skýring greiðanda
+      { "Fyrir greiðanda" }                                             // Skýring greiðanda
     ]
     // Vantar
 }
