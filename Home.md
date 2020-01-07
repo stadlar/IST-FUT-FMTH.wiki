@@ -15,4 +15,11 @@ Approved changes:
     5. **interimBooked**: Without credit limit.
     6. **forwardAvailable**: Status at reference date
 6. Only support JSON messages
+7. The attribute "purposeCode" is used as text key (IS. texta lykill)
+8. The attribute "ultimateDebtor" can be used as referenced person example "0101714569",                                     
+9. The attribute "remittanceInformationStructured" is used as follows 
+   9.1 "referenceissuer": "RF67123456780" used for reference (is. Tilvísun)
+   9.2 "reference": "RF67123456780" used for bill numer (is. Seðilnúmer 7 stafir)
+10. The attribute "remittanceInformationUnstructured" is used for payment description visible for both parties (is. Skýring greiðslu)
+11. The attribute "remittanceInformationUnStructuredArray contains payment definition (is. Skýring greiðanda)
 
