@@ -4,7 +4,7 @@ Only JSON is supported
 
 | Data Element  | Type          | Credit Transfer | Claim Payment | Credit Card Deposit   | Cross Border |
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-| endToEndIdentification                 | Max35Text           | Optional      | Optional      | Optional      |  |
+| endToEndIdentification                 | Max35Text           | Mandatory     | Mandatory     | Mandatory     |  |
 | debtorAccount                          | Account Reference   | Mandatory     | Mandatory     | Mandatory     |  |
 | debtorId                               | Max35Text           | Optional      | Optional      | Optional      |  |
 | ultimateDebtor                         | Max70Text           | Optional      | Optional      | Optional      |  |
