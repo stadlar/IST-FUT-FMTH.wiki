@@ -22,21 +22,22 @@ Approved changes:
    9.2 "reference": "RF67123456780" used for bill numer (is. Seðilnúmer 7 stafir)
 10. The attribute "remittanceInformationUnstructured" is used for payment description visible for both parties (is. Skýring greiðslu)
 11. The attribute "remittanceInformationUnStructuredArray contains payment definition (is. Skýring greiðanda)
+12. If a company has n-eyes payment confirmation process then payment instruction is not done until all required people have confirmed the payment instruction.
 
 ### Definition of elements
 The following elements are used to define the payment product. It is important to understand the meaning of each element to see how it fits in the big picture:
-* **endToEndIdentification** (Max35Text): This element is mandatory and provided by the API consumer to track requests. If API request is successful then paymentId is returned to be used to lookup payment instruction, cancel payment instruction. The is one important notice: Is payment has been performed then cancelling is impossible.
-* **debtorAccount** (Account Reference)	
-* **debtorId** (Max35Text)
-* **ultimateDebtor** (Max70Text)
-* **instructedAmount** (Amount)
-* **creditorAccount** (Account Reference)
-* **creditorId** (Max35Text)
-* **creditorName** (Max70Text)
-* **creditorAddress** (Address)	
-* **ultimateCreditor** (Max70Text)
-* **purposeCode** (Purpose Code)
-* **remittanceInformationUnStructured** (Max140Text)
-* **ExecutionDate** (ISODate)
-* **ExecutionTime** (ISODateTime)	
-* **partialPayment** (Boolean)	
+* **endToEndIdentification** (Max35Text): This element is mandatory and provided by the API consumer to track requests. If API request is successful then paymentId is returned to be used to lookup payment instruction, cancel payment instruction. The is one important notice: Is payment has been performed then cancelling is impossible. 
+* **debtorAccount** (Account Reference): Debtor account is the account used to transfer money from.
+* **debtorId** (Max35Text): Can be used to define id of the debtor.
+* **ultimateDebtor** (Max70Text): Ultimate Debtor identifies the party that owes the cash to the Creditor as a result of receipt of goods or services. 
+* **instructedAmount** (Amount): Amount and currency to be transferred. 
+* **creditorAccount** (Account Reference): Creditor account is the account used to transfer money to.
+* **creditorId** (Max35Text): Can be used to define id of the creditor.
+* **creditorName** (Max70Text): Not used.
+* **creditorAddress** (Address): Not used.
+* **ultimateCreditor** (Max70Text): Not used.
+* **purposeCode** (Purpose Code): Text key (is. Texta lykill)
+* **remittanceInformationUnStructured** (Max140Text): See approved changes.
+* **ExecutionDate** (ISODate): Execution date if not today, if used then set as future date.
+* **ExecutionTime** (ISODateTime): Will be supported in the future.
+* **partialPayment** (Boolean): Only used when a claim is paid by transferring amount from debtorAccount to existing claim. If claim allows partial payment and API consumer want to pay for example ISK 500 of ISK 1000 claim then this flag is used. 
