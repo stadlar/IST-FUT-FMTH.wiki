@@ -2,7 +2,7 @@
 
 Only JSON is supported
 
-| Data Element  | Type          | Credit Transfer | Claim Payment | Credit Card Deposit   | Cross Border |
+| Data Element  | Type          | Icelandic Domestic - Credit Transfer | Icelandic Domestic - Claim Payment | Icelandic Domestic - Credit Card Deposit   |  |
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | endToEndIdentification                 | Max35Text           | Mandatory     | Mandatory     | Mandatory     |  |
 | debtorAccount                          | Account Reference   | Mandatory     | Mandatory     | Mandatory     |  |
