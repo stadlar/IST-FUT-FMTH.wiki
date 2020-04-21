@@ -1,5 +1,10 @@
 # Payment Definitions Get Payment Id
 
+**Call**<br>
+GET /v1/{payment-service}/{payment-product}/info/{endToEndIdentification}<br>
+
+The response of any payment initiation request includes the attribute 'paymentId' that is a unique number to identify the payment initiation request. The attribute 'paymentId' is then used to get information about the payment initiation request or cancel the request if the corresponding banks have not yet started processing the request. In the case of any communication problems when payment initiation request is sent and the response gets lost, the get payment id request can be used to lookup the 'paymentId' from the endToEndIdentification attribute. This is the reason why the endToEndIdentification attribute is required for any payment initiation request.
+
 ## Request
 
 ### Path Parameters
