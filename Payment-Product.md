@@ -1,4 +1,7 @@
 ## Payment Product
+
+The request header requires the header field 'X-Request-ID'. The field is a unique value for the TPP and can be used to get the 'paymentId' for payment instruction already created by TPP. 
+
 ```
 Possible values for Icelandic Domestic products are:
 * Icelandic Domestic Credit Transfer (Account -> Account)
