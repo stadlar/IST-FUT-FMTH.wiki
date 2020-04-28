@@ -15,10 +15,10 @@ Only JSON is supported
 | creditorAddress                        | Address             | n.a.          | n.a.          | n.a.          |  |
 | ultimateCreditor                       | Max70Text           | Optional      | Optional      | Optional      |  |
 | purposeCode                            | Purpose Code        | Optional      | Optional      | Optional      |  |
-| remittanceInformation<br>StructuredArray | Array of Remittance | Optional      | Optional      | Optional      |  |
-| remittanceInformation<br>UnStructured      | Max140Text          | Optional      | n.a.          | Optional      |  |
-| requested<br>ExecutionDate                 | ISODate             | Optional      | Optional      | Optional      |  |
-| requested<br>ExecutionTime                 | ISODateTime         | n.a.          | n.a.          | n.a.          |  |
+| remittanceInformation<br>StructuredArray | Array of Remittance | Optional      | Optional    | Optional      |  |
+| remittanceInformation<br>UnStructured      | Max140Text        | Optional      | Optional    | Optional      |  |
+| requested<br>ExecutionDate                 | ISODate           | Optional      | Optional    | Optional      |  |
+| requested<br>ExecutionTime                 | ISODateTime       | n.a.          | n.a.        | n.a.          |  |
 | partialPayment                         | Boolean             | n.a.          | Mandatory     | n.a.          |  |
 
 **partialPayment** describes the behavior when the payment product offers a partial payment for a claim. 
