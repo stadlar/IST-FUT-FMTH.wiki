@@ -10,7 +10,7 @@ Possible values for Icelandic Domestic products are:
 ```
 
 ### Credit Transfer
-* **endToEndIdentification** (Max35Text): **mandatory**
+* **endToEndIdentification** (Max35Text): **optional**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
 * **debtorId** (Max35Text): **optional**
 * **ultimateDebtor** (Max70Text): **optional**
@@ -51,7 +51,7 @@ Url:
 ```
 
 ### Icelandic Domestic Claim Payment (Account -> Claim)
-* **endToEndIdentification** (Max35Text): **mandatory**
+* **endToEndIdentification** (Max35Text): **optional**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
 * **debtorId** (Max35Text): **optional**
 * **ultimateDebtor** (Max70Text): **optional**
@@ -94,7 +94,7 @@ Url:
 ```
 
 ### Icelandic Domestic Credit Card Deposit (Account -> Credit card)
-* **endToEndIdentification** (Max35Text): **mandatory**
+* **endToEndIdentification** (Max35Text): **optional**
 * **debtorAccount** (incl. type) (Account Reference): **mandatory**
 * **debtorId** (Max35Text): **optional**
 * **ultimateDebtor** (Max70Text): **optional**
