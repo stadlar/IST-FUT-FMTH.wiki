@@ -1,7 +1,5 @@
 ## Iceland - Payment Products
 
-Only JSON is supported
-
 | Data Element  | Type          | Icelandic Domestic - Credit Transfer | Icelandic Domestic - Claim Payment | Icelandic Domestic - Credit Card Deposit   |  |
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | endToEndIdentification                 | Max35Text           | Optional      | Optional      | Optional      |  |
