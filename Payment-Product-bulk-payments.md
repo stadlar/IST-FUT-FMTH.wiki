@@ -29,14 +29,25 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-transfer
     "batchBookingPreferred": true,
     "requestedExecutionDate": "2020-08-01",
     "payments": [
-      {
-        "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
-        "instructedAmount": {"currency": "ISK", "amount": "555"},
-        "creditorAccount": {"iban": "IS02100100109307118603"},
-        "debtorAccount": {"iban": "IS40100100103307118608"},
-        "remittanceInformationUnstructured": "Ref Number Merchant"
-      }
-    ]
+    {
+        "endToEndIdentification": "Short description",
+	"debtorId": "0208714669",
+	"debtorAccount": {
+            "iban": "IS110100260000010208714669"
+        },
+        "creditorId": "0208714669",
+	"creditorAccount": {
+            "iban": "IS710100261234560208714669"
+        },
+	"instructedAmount": {
+            "amount": 99123
+        },
+        "icelandicPurpose": {"code": "03"},
+        "remittanceInformationUnstructured": "My description",
+	"remittanceInformationStructured": {
+            "reference": "ABC (16 char)"
+        }
+    }]
 }
 ```
 
@@ -57,13 +68,25 @@ Url: /v1/bulk-payments/icelandic-domestic-claim-payment
     "batchBookingPreferred": true,
     "requestedExecutionDate": "2020-08-01",
     "payments": [
-      {
-        "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
-        "instructedAmount": {"currency": "ISK", "amount": "555"},
-        "creditorAccount": {"bban": "02100100109307118603"},
-        "debtorAccount": {"iban": "IS40100100103307118608"}
-      }
-    ]
+    {
+        "endToEndIdentification": "Short description",
+	"debtorId": "0208714669",
+	"debtorAccount": {
+            "iban": "IS110100260000010208714669"
+        },
+        "creditorId": "0208714669",
+	"creditorAccount": {
+            "bban": "02100100109307118603"
+        },
+	"instructedAmount": {
+            "amount": 99123
+        },
+        "icelandicPurpose": {"code": "03"},
+        "remittanceInformationUnstructured": "My description",
+	"remittanceInformationStructured": {
+            "reference": "ABC (16 char)"
+        }
+    }]
 }
 ```
 
@@ -84,14 +107,26 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-card-deposit
     "batchBookingPreferred": true,
     "requestedExecutionDate": "2020-08-01",
     "payments": [
-      {
-        "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
-        "instructedAmount": {"currency": "ISK", "amount": "555"},
-        "creditorAccount": {"maskedPan": "4512********1234"},
-        "debtorAccount": {"iban": "IS40100100103307118608"},
-        "ultimateCreditor": "123456-1234"
-      }
-    ]
+    {
+        "endToEndIdentification": "Short description",
+	"debtorId": "0208714669",
+	"debtorAccount": {
+            "iban": "IS110100260000010208714669"
+        },
+        "creditorId": "0208714669",
+	"creditorAccount": {
+            "maskedPan": "4512********1234"
+        },
+        "ultimateCreditorId": "123456-1234"
+	"instructedAmount": {
+            "amount": 99123
+        },
+        "icelandicPurpose": {"code": "03"},
+        "remittanceInformationUnstructured": "My description",
+	"remittanceInformationStructured": {
+            "reference": "ABC (16 char)"
+        }
+    }]
 }
 ```
 
@@ -104,12 +139,24 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-card-deposit
     "batchBookingPreferred": true,
     "requestedExecutionDate": "2020-08-01",
     "payments": [
-      {
-        "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
-        "instructedAmount": {"currency": "ISK", "amount": "555"},
-        "creditorAccount": {"pan": "1234567890"},
-        "debtorAccount": {"iban": "IS40100100103307118608"}
-      }
-    ]
+    {
+        "endToEndIdentification": "Short description",
+	"debtorId": "0208714669",
+	"debtorAccount": {
+            "iban": "IS110100260000010208714669"
+        },
+        "creditorId": "0208714669",
+	"creditorAccount": {
+            "pan": "1234567890"
+        },
+	"instructedAmount": {
+            "amount": 99123
+        },
+        "icelandicPurpose": {"code": "03"},
+        "remittanceInformationUnstructured": "My description",
+	"remittanceInformationStructured": {
+            "reference": "ABC (16 char)"
+        }
+    }]
 }
 ```
