@@ -23,11 +23,23 @@ Possible values are:
 Url: /v1/periodic-payments/icelandic-domestic-credit-transfer
 
 {
-    "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
-    "instructedAmount": {"currency": "ISK", "amount": "555"},
-    "debtorAccount": {"iban": "IS40100100103307118608"},
-    "creditorAccount": {"iban": "IS02100100109307118603"},
-    "remittanceInformationUnstructured": "Ref Number Merchant",
+    "endToEndIdentification": "Short description",
+    "debtorId": "0208714669",
+    "debtorAccount": {
+        "iban": "IS110100260000010208714669"
+    },
+    "creditorId": "0208714669",
+    "creditorAccount": {
+        "iban": "IS710100261234560208714669"
+    },
+    "instructedAmount": {
+        "amount": 99123
+    },
+    "icelandicPurpose": {"code": "03"},
+    "remittanceInformationUnstructured": "My description",
+    "remittanceInformationStructured": {
+      "reference": "ABC (16 char)"
+    },
     "startDate": "2020-03-01",
     "executionRule": "preceding",
     "frequency": "monthly",
@@ -51,10 +63,23 @@ Url: /v1/periodic-payments/icelandic-domestic-credit-transfer
 Url: /v1/periodic-payments/icelandic-domestic-claim-payment
 
 {
-    "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
-    "instructedAmount": {"currency": "ISK", "amount": "555"},
-    "debtorAccount": {"iban": "IS40100100103307118608"},
-    "creditorAccount": {"bban": "02100100109307118603"},
+    "endToEndIdentification": "Short description",
+    "debtorId": "0208714669",
+    "debtorAccount": {
+        "iban": "IS110100260000010208714669"
+    },
+    "creditorId": "0208714669",
+    "creditorAccount": {
+        "bban": "02100100109307118603"
+    },
+    "instructedAmount": {
+        "amount": 99123
+    },
+    "icelandicPurpose": {"code": "03"},
+    "remittanceInformationUnstructured": "My description",
+    "remittanceInformationStructured": {
+      "reference": "ABC (16 char)"
+    },
     "startDate": "2020-03-01",
     "executionRule": "preceding",
     "frequency": "monthly",
@@ -80,11 +105,24 @@ Url: /v1/periodic-payments/icelandic-domestic-claim-payment
 Url: /v1/periodic-payments/icelandic-domestic-credit-card-deposit
 
 {
-    "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
-    "instructedAmount": {"currency": "ISK", "amount": "555"},
-    "debtorAccount": {"iban": "IS40100100103307118608"},
-    "creditorAccount": {"maskedPan": "4512********1234"},
-    "ultimateCreditor": "123456-1234",
+    "endToEndIdentification": "Short description",
+    "debtorId": "0208714669",
+    "debtorAccount": {
+        "iban": "IS110100260000010208714669"
+    },
+    "creditorId": "0208714669",
+    "creditorAccount": {
+        "maskedPan": "4512********1234"
+    },
+    "ultimateCreditorId": "123456-1234",
+    "instructedAmount": {
+        "amount": 99123
+    },
+    "icelandicPurpose": {"code": "03"},
+    "remittanceInformationUnstructured": "My description",
+    "remittanceInformationStructured": {
+      "reference": "ABC (16 char)"
+    },
     "startDate": "2020-03-01",
     "executionRule": "preceding",
     "frequency": "monthly",
@@ -97,10 +135,24 @@ Url: /v1/periodic-payments/icelandic-domestic-credit-card-deposit
 Url: /v1/periodic-payments/icelandic-domestic-credit-card-deposit
 
 {
-    "endToEndIdentification": "278f475b-cfd2-4247-b330-cabfb10f2721",
-    "instructedAmount": {"currency": "ISK", "amount": "555"},
-    "debtorAccount": {"iban": "IS40100100103307118608"},
-    "creditorAccount": {"pan": "1234567890"},
+    "endToEndIdentification": "Short description",
+    "debtorId": "0208714669",
+    "debtorAccount": {
+        "iban": "IS110100260000010208714669"
+    },
+    "creditorId": "0208714669",
+    "creditorAccount": {
+        "pan": "1234567890"
+    },
+    "ultimateCreditorId": "123456-1234",
+    "instructedAmount": {
+        "amount": 99123
+    },
+    "icelandicPurpose": {"code": "03"},
+    "remittanceInformationUnstructured": "My description",
+    "remittanceInformationStructured": {
+      "reference": "ABC (16 char)"
+    },
     "startDate": "2020-03-01",
     "executionRule": "preceding",
     "frequency": "monthly",
