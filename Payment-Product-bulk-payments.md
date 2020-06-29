@@ -16,6 +16,8 @@ Possible values are:
 * **endToEndIdentification** (Max35Text): **optional**
 * **paymentInformationId** (Max35Text): **optional**
 * **debtorAccount** (Account Reference): **optional**
+* **currency** (Currency): **optional**
+* **confidentiality** (Boolean) **optional**
 * **paymentInformationId** (Max35Text): **optional**
 * **requestedExecutionDate** (ISODate): **optional**
 * **requestedExecutionTime** (ISODateTime): **optional**
@@ -32,6 +34,7 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-transfer
     "debtorAccount": {
          "iban": "IS110100260000010208714669"
     },
+    "confidentiality": false,
     "payments": [
     {
         "endToEndIdentification": "Short description",
