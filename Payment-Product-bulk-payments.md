@@ -15,7 +15,8 @@ Possible values are:
 ### Icelandic Domestic Credit Transfer
 * **endToEndIdentification** (Max35Text): **optional**
 * **paymentInformationId** (Max35Text): **optional**
-* **batchBookingPreferred** (Boolean): **optional**
+* **debtorAccount** (Account Reference): **optional**
+* **paymentInformationId** (Max35Text): **optional**
 * **requestedExecutionDate** (ISODate): **optional**
 * **requestedExecutionTime** (ISODateTime): **optional**
 * **payments** (Bulk Entry): **mandatory** Same structure as [[Payment Product|Payment-Product]] except (requestedExecutionDate and requestedExecutionTime)
