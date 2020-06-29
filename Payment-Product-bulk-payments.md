@@ -28,13 +28,12 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-transfer
     "paymentInformationId": "278f475b-cfd2-4247-b330-cabfb10f2721",
     "batchBookingPreferred": true,
     "requestedExecutionDate": "2020-08-01",
+    "debtorAccount": {
+         "iban": "IS110100260000010208714669"
+    },
     "payments": [
     {
         "endToEndIdentification": "Short description",
-	"debtorId": "0208714669",
-	"debtorAccount": {
-            "iban": "IS110100260000010208714669"
-        },
         "creditorId": "0208714669",
 	"creditorAccount": {
             "iban": "IS710100261234560208714669"
