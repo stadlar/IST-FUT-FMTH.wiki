@@ -17,7 +17,7 @@ Possible values are:
 * **paymentInformationId** (Max35Text): **optional**
 * **debtorAccount** (Account Reference): **optional**
 * **currency** (Currency): **optional**
-* **confidentiality** (Boolean) **optional**
+* **confidentiality** (Boolean): **optional**
 * **paymentInformationId** (Max35Text): **optional**
 * **requestedExecutionDate** (ISODate): **optional**
 * **requestedExecutionTime** (ISODateTime): **optional**
