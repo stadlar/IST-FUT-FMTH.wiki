@@ -1,9 +1,9 @@
 ## Payment Product
 ```
 Possible values are:
-* Icelandic Domestic Credit Transfer (Account -> Account)
-* Icelandic Domestic Claim Payment (Account -> Claim)
-* Icelandic Domestic Card Top-up (Account -> Credit card)
+* Icelandic Credit Transfer (Account -> Account)
+* Icelandic Claim Payment (Account -> Claim)
+* Icelandic Card Top-up (Account -> Credit card)
 ```
 ### Attributes/Rules
 * **paymentInformationId**:
@@ -12,7 +12,7 @@ Possible values are:
     * **New**: batch is created
     * **Existing**: Transactions are added to an existing batch
 
-### Icelandic Domestic Credit Transfer
+### Icelandic Credit Transfer
 * **endToEndIdentification** (Max35Text): **optional**
 * **paymentInformationId** (Max35Text): **optional**
 * **debtorAccount** (Account Reference): **optional**
@@ -25,7 +25,7 @@ Possible values are:
 
 #### Example
 ```
-Url: /v1/bulk-payments/icelandic-domestic-credit-transfer
+Url: /v1/bulk-payments/icelandic-credit-transfer
 
 {
     "paymentInformationId": "278f475b-cfd2-4247-b330-cabfb10f2721",
@@ -54,7 +54,7 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-transfer
 }
 ```
 
-### Icelandic Domestic Claim Payment (Account -> Claim)
+### Icelandic Claim Payment (Account -> Claim)
 * **endToEndIdentification** (Max35Text): **optional**
 * **paymentInformationId** (Max35Text): **optional**
 * **batchBookingPreferred** (Boolean): **optional**
@@ -64,7 +64,7 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-transfer
 
 #### Example
 ```
-Url: /v1/bulk-payments/icelandic-domestic-claim-payment
+Url: /v1/bulk-payments/icelandic-claim-payment
 
 {
     "paymentInformationId": "278f475b-cfd2-4247-b330-cabfb10f2721",
@@ -93,7 +93,7 @@ Url: /v1/bulk-payments/icelandic-domestic-claim-payment
 }
 ```
 
-### Icelandic Domestic Credit Card Deposit (Account -> Credit card)
+### Icelandic Credit Card Deposit (Account -> Credit card)
 * **endToEndIdentification** (Max35Text): **optional**
 * **paymentInformationId** (Max35Text): **optional**
 * **batchBookingPreferred** (Boolean): **optional**
@@ -103,7 +103,7 @@ Url: /v1/bulk-payments/icelandic-domestic-claim-payment
 
 #### Example 1
 ```
-Url: /v1/bulk-payments/icelandic-domestic-credit-card-deposit
+Url: /v1/bulk-payments/icelandic-credit-card-deposit
 
 {
     "paymentInformationId": "278f475b-cfd2-4247-b330-cabfb10f2721",
@@ -135,7 +135,7 @@ Url: /v1/bulk-payments/icelandic-domestic-credit-card-deposit
 
 #### Example 2
 ```
-Url: /v1/bulk-payments/icelandic-domestic-credit-card-deposit
+Url: /v1/bulk-payments/icelandic-credit-card-deposit
 
 {
     "paymentInformationId": "278f475b-cfd2-4247-b330-cabfb10f2721",
