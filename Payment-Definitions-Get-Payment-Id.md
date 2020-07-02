@@ -12,7 +12,7 @@ The response of any payment initiation request includes the attribute 'paymentId
 |------------------|--------|------------------------------------------------------------------------------------------------------------------------|
 | payment- service | String | The possible values are “payments”, “bulk-payments” and “periodic-payments”.  See [[Payment-Service\|Payment-Service]] |
 | payment- product | String | The addressed payment product endpoint, e.g. for SEPA Credit Transfers (SCT). See [[Payment-Product\|Payment-Product]] |
-| endToEndIdentification | String | Identification of the related payment. |
+| X-Request-ID | String | Identification of the related payment. |
 
 ### Request Header
 | Attribute                                             | Type    | Condition    | Description                                                                                                                                                                                                                                                                        |
