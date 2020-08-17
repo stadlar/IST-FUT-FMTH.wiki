@@ -1,4 +1,4 @@
-# Staðlaráð Íslands | https://www.stadlar.is/ | VSS 310 Greiðslur og innlán
+# Staðlaráð Íslands | https://www.stadlar.is/ | WA 310 Greiðslur og innlán
 
 ## Phase 2
 
