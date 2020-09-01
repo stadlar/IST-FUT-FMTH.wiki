@@ -3,13 +3,7 @@
     * Foreign payments
       * Customer Credit Transfer Initiation (Pain.001)
       * Customer Payment Status Report (Pain.002)
-      * Customer Payment Reversal (Pain.007)
-    * Credit cards
-      * Get Card Account List
-      * Get Card Account Details
-      * Get Card Account Balance
-      * Get Card Account Transaction List
-    * Debit cards
+    * Cards (Credit, Debit)
       * Get Card Account List
       * Get Card Account Details
       * Get Card Account Balance
