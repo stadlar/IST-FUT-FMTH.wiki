@@ -70,6 +70,6 @@ choice.
 ## 8. Multilevel SCA Approach: Example of the Redirect SCA Approach
 
 The multilevel SCA Approach supports the authorization of payment by several users, e.g.
-in a 4 eyes principle authorization. Multilevel SCA is always handled with the Explicit start of
-the several Authorisation Mechanisms. In the following the flow for a 4 eyes principle
+in a four eyes principle authorization. Multilevel SCA is always handled with the Explicit start of
+the several Authorisation Mechanisms. In the following the flow for a four eyes principle
 authorization is shown, where both SCA are performed by a redirect. 
