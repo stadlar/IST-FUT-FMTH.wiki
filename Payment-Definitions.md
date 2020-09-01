@@ -10,17 +10,17 @@
 | instructedAmount                       | Amount              | Mandatory     | Mandatory     | Mandatory     |  |
 | creditorAccount                        | Account Reference   | Mandatory     | Mandatory     | Mandatory     |  |
 | creditorId                             | Max35Text           | Optional      | Optional      | Optional      |  |
-| creditorName                           | Max70Text           | n.a.          | n.a.          | n.a.          |  |
-| creditorAddress                        | Address             | n.a.          | n.a.          | n.a.          |  |
+| creditorName                           | Max70Text           | N.A.          | N.A.          | N.A.          |  |
+| creditorAddress                        | Address             | N.A.          | N.A.          | N.A.          |  |
 | ultimateCreditor                       | Max70Text           | Optional      | Optional      | Optional      |  |
 | ultimateCreditorId                     | UltimateCreditorId  | Optional      | Optional      | Optional      |  |
-| purposeCode                            | Purpose Code        | n.a.          | n.a.          | n.a.          |  |
+| purposeCode                            | Purpose Code        | N.A.          | N.A.          | N.A.          |  |
 | icelandicPurpose                       | IcelandicPurpose    | Optional      | Optional      | Optional      |  |
 | remittanceInformation<br>Structured    | Remittance          | Optional      | Optional      | Optional      |  |
 | remittanceInformation<br>UnStructured  | Max140Text          | Optional      | Optional      | Optional      |  |
 | requested<br>ExecutionDate             | ISODate             | Optional      | Optional      | Optional      |  |
-| requested<br>ExecutionTime             | ISODateTime         | n.a.          | n.a.          | n.a.          |  |
-| partialPayment                         | Boolean             | n.a.          | Mandatory     | n.a.          |  |
+| requested<br>ExecutionTime             | ISODateTime         | N.A.          | N.A.          | N.A.          |  |
+| partialPayment                         | Boolean             | N.A.          | Mandatory     | N.A.          |  |
 
 **partialPayment** describes the behavior when the payment product offers a partial payment for a claim. <br>
 **icelandicPurpose** Text key to describe the purpose of the transaction <br>
