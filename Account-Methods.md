@@ -4,8 +4,10 @@
 Creates an account information consent resource at the ASPSP regarding access to accounts specified in this request
 
 ### [[Consent Request on Account List or without Indication of Accounts|Account-Definitions-Consent Request on Account List or without Indication of Accounts]]
-This function is supported by the same call as the Consent Request on Dedicated Accounts. The only difference is that the call only contains the "availableAccounts" or “availableAccountsWithBalances” sub attribute within the "access" attribute with value "allAccounts".<br><br>
-In this case the call creates an account information consent resource at the ASPSP to return a list of all available accounts, resp. all available accounts with its balances. For the first of these specific Consent Requests, no assumptions are made for the SCA Approach by this specification, since there are no balances or transaction information contained and this is then not unambigously required by [EBA-RTS]. It is up to the ASPSP to implement the appropriate requirements on customer authentication.
+This function is supported by the same call as the Consent Request on Dedicated Accounts. The only difference is that the call only contains the "availableAccounts" or “availableAccountsWithBalances” sub attribute within the "access" attribute with value "allAccounts".
+
+
+In this case the call creates an account information consent resource at the ASPSP to return a list of all available accounts, resp. all available accounts with its balances. For the first of these specific Consent Requests, no assumptions are made for the SCA Approach by this specification, since there are no balances or transaction information contained and this is then not unambiguously required by [EBA-RTS]. It is up to the ASPSP to implement the appropriate requirements on customer authentication.
 
 ### [[Get Status Request|Account-Definitions-Get-Status-Request]]
 Can check the status of an account information consent resource
