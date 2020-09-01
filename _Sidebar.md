@@ -1,10 +1,21 @@
 * [[Home|Home]]
   * [[Phase 3|Phase-3]]
-    * *Phase 3*
-    * Get Card Account List
-    * Get Card Account Details
-    * Get Card Account Balance
-    * Get Card Account Transaction List
+    * Foreign payments
+      * Customer Credit Transfer Initiation (Pain.001)
+      * Customer Payment Status Report (Pain.002)
+      * Customer Payment Reversal (Pain.007)
+    * Credit cards
+      * Get Card Account List
+      * Get Card Account Details
+      * Get Card Account Balance
+      * Get Card Account Transaction List
+    * Debit cards
+      * Get Card Account List
+      * Get Card Account Details
+      * Get Card Account Balance
+      * Get Card Account Transaction List
+    * Exchange rate
+    * Indices
   * [[Phase 2|Phase-2]]
   * [[Payment Definitions|Payment-Definitions]]
     * [[Initiation Flows|Payment-Initiation-Flows]]
