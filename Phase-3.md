@@ -13,6 +13,7 @@
 | creditorId                             | Max35Text           | Optional      | Optional      |
 | creditorName                           | Max70Text           | Mandatory     | Mandatory     |
 | creditorAddress                        | Address             | Mandatory     | Mandatory     |
+| creditorAgent                          | Max35Text           | n/a           | Mandatory     | 
 | ultimateCreditor                       | Max70Text           | Optional      | Optional      |
 | ultimateCreditorId                     | UltimateCreditorId  | n/a           | n/a           |
 | purposeCode                            | Purpose Code        | n/a           | n/a           |
