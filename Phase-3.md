@@ -18,7 +18,7 @@
 | purposeCode                            | Purpose Code        | n/a           | n/a           |
 | icelandicPurpose                       | IcelandicPurpose    | n/a           | n/a           |
 | centralBankPurposeCode                 | CentralBankPurpose  | Mandatory     | Mandatory     |
-| remittanceInformation<br>Structured    | Remittance          | Optional      | Optional      |
+| remittanceInformation<br>Structured    | Remittance          | n/a           | n/a           |
 | remittanceInformation<br>UnStructured  | Max140Text          | Optional      | Optional      |
 | requested<br>ExecutionDate             | ISODate             | Optional      | Optional      |
 | requested<br>ExecutionTime             | ISODateTime         | n/a           | n/a           |
