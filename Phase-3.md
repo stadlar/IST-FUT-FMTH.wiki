@@ -19,7 +19,7 @@
 | ultimateCreditorId                     | UltimateCreditorId  | n/a           | n/a           |
 | purposeCode                            | Purpose Code        | n/a           | n/a           |
 | chargeBearer                           | ChargeBearer        | Optional      | Optional      |
-| expressPayment                         | Boolean             | n/a           | Optional      |
+| serviceLevel                           | Service Level Code  | n/a           | Optional      |
 | icelandicPurpose                       | IcelandicPurpose    | n/a           | n/a           |
 | centralBankPurposeCode                 | CentralBankPurpose  | Mandatory     | Mandatory     |
 | remittanceInformation<br>Structured    | Remittance          | n/a           | n/a           |
