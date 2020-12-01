@@ -4,7 +4,7 @@
 | ------------- |:-------------:|:-------------:|:-------------:|
 | endToEndIdentification                 | Max35Text           | Optional      | Optional      | 
 | debtorAccount                          | Account Reference   | Mandatory     | Mandatory     |
-| costDebtorAccount                      | Account Reference   | Optional      | Optional      |
+| chargesAccount                         | Account Reference   | Optional      | Optional      |
 | debtorId                               | Max35Text           | Optional      | Optional      |
 | ultimateDebtor                         | Max70Text           | Optional      | Optional      |
 | ultimateDebtorId                       | UltimateDebtorId    | Optional      | Optional      |
