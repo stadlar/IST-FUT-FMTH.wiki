@@ -40,7 +40,9 @@ It´s recommended to use the same idempotent key again when the client system do
 Header example:
 
 ```
-curl -X POST "/v1/payments/sepa-credit-transfers" -H "accept: text/plain"  -H "Idempotent-Key:uuid" -H "xRequestID: <random-UUID>" -H "pSUIPAddress: <IP-Address>" -H "Authorization: Bearer <Access-Token>" -H "Content-Type: application/json-patch+json" -d "<payment-payload>"
+curl -X POST "/v1/payments/sepa-credit-transfers" -H "accept: text/plain"  -H "Idempotent-Key:uuid" `
+ -H "xRequestID: <random-UUID>" -H "pSUIPAddress: <IP-Address>" -H "Authorization: Bearer <Access-Token>" ` 
+ -H "Content-Type: application/json-patch+json" -d "<payment-payload>"
   
 POST /v1/payments/sepa-credit-transfers
 Host:
